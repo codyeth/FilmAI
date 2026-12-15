@@ -1,0 +1,10 @@
+{"thu_muc_clip": "clips", "ra": "final.mp4", "toc_do": 1.05, "lufs": -16,
+ "clip": [
+  {"file": "LON03-C01.mp4", "in": 1.55, "out": 7.75},
+  {"file": "LON03-C02.mp4", "in": 0.4, "out": 7.45},
+  {"file": "LON03-C03.mp4", "in": 1.05, "out": 7.15},
+  {"file": "LON03-C04.mp4", "in": 1.5, "out": 7.3},
+  {"file": "LON03-C05.mp4", "in": 0.0, "out": 9.95},
+  {"file": "LON03-C06.mp4", "in": 0.2, "out": 7.95},
+  {"file": "LON03-C07.mp4", "in": 0.0, "out": 8.0}
+ ]}

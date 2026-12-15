@@ -1,0 +1,19 @@
+{"thu_muc_clip": "clips", "ra": "final.mp4", "toc_do": 1.05, "lufs": -16,
+ "clip": [
+  {"file": "LON04-C01.mp4", "in": 0.0, "out": 6.9},
+  {"file": "LON04-C02.mp4", "in": 0.7, "out": 7.9},
+  {"file": "LON04-C03.mp4", "in": 0.9, "out": 7.8},
+  {"file": "LON04-C04.mp4", "in": 0.3, "out": 7.4},
+  {"file": "LON04-C05.mp4", "in": 0.6, "out": 3.6},
+  {"file": "LON04-C05.mp4", "in": 4.4, "out": 7.9},
+  {"file": "LON04-C06.mp4", "in": 0.75, "out": 3.9},
+  {"file": "LON04-C06.mp4", "in": 4.8, "out": 9.4},
+  {"file": "LON04-C07.mp4", "in": 1.45, "out": 3.35},
+  {"file": "LON04-C07.mp4", "in": 4.2, "out": 7.35},
+  {"file": "LON04-C08.mp4", "in": 0.3, "out": 9.6},
+  {"file": "LON04-C09.mp4", "in": 0.35, "out": 7.3},
+  {"file": "LON04-C10.mp4", "in": 0.85, "out": 3.55},
+  {"file": "LON04-C10.mp4", "in": 4.15, "out": 8.0},
+  {"file": "LON04-C11.mp4", "in": 0.4, "out": 7.98},
+  {"file": "LON04-C12.mp4", "in": 0.55, "out": 7.9}
+ ]}

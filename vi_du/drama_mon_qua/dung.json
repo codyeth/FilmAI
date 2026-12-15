@@ -1,0 +1,12 @@
+{
+ "thu_muc_clip": "clips",
+ "ra": "final_dr01.mp4",
+ "toc_do": 1.05,
+ "lufs": -16,
+ "clip": [
+  {"file": "DR01-C01.mp4", "in": 0.4, "out": 4.9},
+  {"file": "DR01-C02.mp4", "in": 0.3, "out": 5.2},
+  {"file": "DR01-C03.mp4", "in": 0.1},
+  {"file": "DR01-C04.mp4", "in": 0.5, "out": 7.4, "toc_do": 0.97}
+ ]
+}

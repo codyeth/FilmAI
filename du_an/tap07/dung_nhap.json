@@ -1,0 +1,127 @@
+{
+  "thu_muc_clip": "clips",
+  "ra": "final.mp4",
+  "toc_do": 1.05,
+  "lufs": -16,
+  "kenh": "thu-thao",
+  "_ghi": "NHÁP – chưa có clip. in/out đo khi có clip (silencedetect -32 dB: in = đầu tiếng -0,12; out = cuối tiếng +0,3), tách lặng > 0,4 s thành nhiều đoạn cùng file (luật 14), cắt chữ lặp (luật 18). Luật 7: C01–C08, C10 không chữ. C09 chữ chốt hiện từng dòng theo 3 đoạn (đặt 'tu' theo lúc nói ý đó, 'den' gối 0,25 s). C11 nhãn lưu. Endcard 2 s (luật 17: không câm quá 2 s; xep_clip.py chưa có mục nhạc nền, nếu muốn nhạc nhẹ thì phải thêm tay). File C01, C02, C08 từ tool; các file khác tạo tay, đổi tên TAP07-Cxx.mp4.",
+  "clip": [
+    {
+      "file": "TAP07-C01.mp4"
+    },
+    {
+      "file": "TAP07-C02.mp4"
+    },
+    {
+      "file": "TAP07-C03.mp4"
+    },
+    {
+      "file": "TAP07-C04.mp4"
+    },
+    {
+      "file": "TAP07-C05.mp4"
+    },
+    {
+      "file": "TAP07-C06.mp4"
+    },
+    {
+      "file": "TAP07-C07.mp4"
+    },
+    {
+      "file": "TAP07-C08.mp4"
+    },
+    {
+      "file": "TAP07-C09.mp4",
+      "_cho": "đoạn 1: đầu câu -> hết 'chắn kín gió sát nền'",
+      "chu": [
+        {
+          "kieu": "chot",
+          "dong": [
+            "CHẮN KÍN GIÓ SÁT NỀN"
+          ],
+          "co": 48,
+          "tu": 0,
+          "y": 1150
+        }
+      ]
+    },
+    {
+      "file": "TAP07-C09.mp4",
+      "_cho": "đoạn 2: 'lót rơm khô'",
+      "chu": [
+        {
+          "kieu": "chot",
+          "dong": [
+            "CHẮN KÍN GIÓ SÁT NỀN",
+            "LÓT RƠM KHÔ THẬT DÀY"
+          ],
+          "co": 48,
+          "tu": 0,
+          "y": 1150
+        }
+      ]
+    },
+    {
+      "file": "TAP07-C09.mp4",
+      "_cho": "đoạn 3: 'bóng treo xích, nhìn heo con nằm mà nâng hạ'",
+      "chu": [
+        {
+          "kieu": "chot",
+          "dong": [
+            "CHẮN KÍN GIÓ SÁT NỀN",
+            "LÓT RƠM KHÔ THẬT DÀY",
+            "NHÌN HEO NẰM, CHỈNH BÓNG"
+          ],
+          "co": 48,
+          "tu": 0,
+          "y": 1150
+        }
+      ]
+    },
+    {
+      "file": "TAP07-C10.mp4"
+    },
+    {
+      "file": "TAP07-C11.mp4",
+      "_cho": "nhãn hiện lúc nói 'nhớ lưu video'",
+      "chu": [
+        {
+          "kieu": "luu",
+          "noi": "LƯU LẠI, RÉT NÀY CẦN ĐẤY",
+          "y": 1300
+        }
+      ]
+    }
+  ],
+  "endcard": {
+    "giay": 2,
+    "tieu_de": "Ô ÚM MÙA RÉT",
+    "y": [
+      [
+        "Chắn gió sát nền",
+        "chừa khe thoáng phía trên"
+      ],
+      [
+        "Lót rơm khô thật dày",
+        "nền ô úm luôn khô"
+      ],
+      [
+        "Nhiệt kế ngang chỗ nằm",
+        "tuần đầu ~32°C, mỗi tuần hạ dần"
+      ],
+      [
+        "Bóng treo bằng xích",
+        "cách nền ~50–60 cm, xa rơm"
+      ],
+      [
+        "Chồng đống thì hạ bóng",
+        "tránh xa bóng thì nâng lên"
+      ],
+      [
+        "Đi lỏng: không tự đổ thuốc",
+        "báo thú y; bỏ bú, có máu, lả: gọi gấp"
+      ]
+    ],
+    "nut": "+ Theo dõi"
+  }
+}

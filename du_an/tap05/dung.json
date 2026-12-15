@@ -1,0 +1,171 @@
+{
+ "thu_muc_clip": "clips",
+ "ra": "final.mp4",
+ "toc_do": 1.05,
+ "lufs": -16,
+ "kenh": "thu-thao",
+ "_ghi": "in/out đo bằng năng lượng tiếng (lọc 250-3500 Hz) + silencedetect + faster-whisper; cắt đôi C02-C08 đúng chỗ đổi shot (scene detect) để bỏ lặng giữa hai người nói. C07 dùng bản gen lại (1). C10 dùng bản gen lại thứ 3 'TAP05-C10 (2).mp4' (nền đúng set). Sửa theo cham_diem.md: tách thêm C03 (lặng 4.97-5.6), C08 (lặng 1.92-2.5), C10 (lặng 3.68-4.35). Chữ chốt C09 hiện từng dòng (3 mục chot chồng nhau, den gối 0.25 s cho khỏi chớp), rút gọn chữ để mỗi ý 1 dòng cùng cỡ 48 vì hau_ky xuống hàng bằng chữ nhỏ hơn. tu/den tính theo đoạn đã cắt sau tốc độ 1.05, cộng bù lệch làm tròn khung tích luỹ (~0.25 s ở cuối phim).",
+ "clip": [
+  {
+   "file": "TAP05-C01.mp4",
+   "in": 2.03,
+   "out": 6.03
+  },
+  {
+   "file": "TAP05-C02.mp4",
+   "in": 0.33,
+   "out": 3.54
+  },
+  {
+   "file": "TAP05-C02.mp4",
+   "in": 3.73,
+   "out": 8.0
+  },
+  {
+   "file": "TAP05-C03.mp4",
+   "in": 0.95,
+   "out": 2.95
+  },
+  {
+   "file": "TAP05-C03.mp4",
+   "in": 3.63,
+   "out": 5.15
+  },
+  {
+   "file": "TAP05-C03.mp4",
+   "in": 5.45,
+   "out": 8.0
+  },
+  {
+   "file": "TAP05-C04.mp4",
+   "in": 0.63,
+   "out": 2.13
+  },
+  {
+   "file": "TAP05-C04.mp4",
+   "in": 2.98,
+   "out": 7.82
+  },
+  {
+   "file": "TAP05-C05.mp4",
+   "in": 0.0,
+   "out": 3.48
+  },
+  {
+   "file": "TAP05-C05.mp4",
+   "in": 3.98,
+   "out": 7.95
+  },
+  {
+   "file": "TAP05-C06.mp4",
+   "in": 0.0,
+   "out": 2.5
+  },
+  {
+   "file": "TAP05-C06.mp4",
+   "in": 2.83,
+   "out": 8.0
+  },
+  {
+   "file": "TAP05-C07 (1).mp4",
+   "in": 0.0,
+   "out": 4.5
+  },
+  {
+   "file": "TAP05-C07 (1).mp4",
+   "in": 4.93,
+   "out": 8.04
+  },
+  {
+   "file": "TAP05-C08.mp4",
+   "in": 0.25,
+   "out": 2.02
+  },
+  {
+   "file": "TAP05-C08.mp4",
+   "in": 2.45,
+   "out": 3.72
+  },
+  {
+   "file": "TAP05-C08.mp4",
+   "in": 4.13,
+   "out": 8.04
+  },
+  {
+   "file": "TAP05-C09.mp4",
+   "in": 0.18,
+   "out": 8.04,
+   "chu": [
+    {
+     "kieu": "chot",
+     "dong": [
+      "DỌN PHÂN MỖI NGÀY"
+     ],
+     "co": 48,
+     "tu": 1.3,
+     "den": 3.05,
+     "y": 1150
+    },
+    {
+     "kieu": "chot",
+     "dong": [
+      "DỌN PHÂN MỖI NGÀY",
+      "CHE KÍN CHỖ NẰM, HỞ KHE NÓC"
+     ],
+     "co": 48,
+     "tu": 2.8,
+     "den": 5.55,
+     "y": 1150
+    },
+    {
+     "kieu": "chot",
+     "dong": [
+      "DỌN PHÂN MỖI NGÀY",
+      "CHE KÍN CHỖ NẰM, HỞ KHE NÓC",
+      "SÁNG NGỬI, CAY MẮT MỞ THÊM"
+     ],
+     "co": 48,
+     "tu": 5.3,
+     "y": 1150
+    }
+   ]
+  },
+  {
+   "file": "TAP05-C10 (2).mp4",
+   "in": 0.38,
+   "out": 3.8
+  },
+  {
+   "file": "TAP05-C10 (2).mp4",
+   "in": 4.28,
+   "out": 8.04,
+   "chu": [
+    {
+     "kieu": "luu",
+     "tu": 2.0,
+     "y": 1300
+    }
+   ]
+  }
+ ],
+ "endcard": {
+  "giay": 3,
+  "tieu_de": "CHE CHUỒNG MÙA RÉT",
+  "nhan": "NHỚ 3 VIỆC",
+  "y": [
+   [
+    "Dọn phân mỗi ngày",
+    "khơi rãnh, đừng để nước tiểu đọng"
+   ],
+   [
+    "Che kín chỗ heo nằm",
+    "hở 1 khe trên nóc"
+   ],
+   [
+    "Sáng cúi ngửi",
+    "cay mắt thì mở thêm"
+   ]
+  ],
+  "nut": "+ Theo dõi"
+ }
+}

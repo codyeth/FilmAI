@@ -1,0 +1,197 @@
+{
+  "thu_muc_clip": "clips",
+  "ra": "final.mp4",
+  "toc_do": 1.1,
+  "lufs": -16,
+  "kenh": "thu-thao",
+  "_ghi": "in/out đo 2026-12-13 bằng silencedetect -32 dB + faster-whisper large-v3 (in = đầu tiếng -0,12; out = cuối tiếng +0,3; khoảng lặng >= 0,55 s giữa câu thì tách đoạn cùng file, cắt sát chỗ đổi shot). toc_do chung 1.1 (để final ≤ 75 s). C09 một đoạn, 3 khung chot hiện theo lời, gối 0,25 s. C06 TẠM: phải gen lại (Thảo sai mặt/tóc, shot 2 sai bối cảnh).",
+  "clip": [
+    {
+      "file": "TAP07-C01.mp4",
+      "in": 1.1,
+      "out": 4.25,
+      "_ghi": "bác gái: 'Ông ơi, cả ổ heo con đi lỏng hết rồi' – Flow nuốt mất câu 'Mới mười ngày tuổi...'"
+    },
+    {
+      "file": "TAP07-C01.mp4",
+      "in": 5.47,
+      "out": 6.2
+    },
+    {
+      "file": "TAP07-C01.mp4",
+      "in": 6.45,
+      "out": 7.99
+    },
+    {
+      "file": "TAP07-C02.mp4",
+      "in": 0.26,
+      "out": 4.0
+    },
+    {
+      "file": "TAP07-C02.mp4",
+      "in": 4.22,
+      "out": 5.32
+    },
+    {
+      "file": "TAP07-C02.mp4",
+      "in": 5.63,
+      "out": 7.93
+    },
+    {
+      "file": "TAP07-C03.mp4",
+      "in": 0.46,
+      "out": 7.86,
+      "_ghi": "shot 2 (từ 3,5 s) nền tường vàng mái ngói, giữ (mức vừa)"
+    },
+    {
+      "file": "TAP07-C04.mp4",
+      "in": 0.44,
+      "out": 2.9
+    },
+    {
+      "file": "TAP07-C04.mp4",
+      "in": 3.76,
+      "out": 9.92
+    },
+    {
+      "file": "TAP07-C05.mp4",
+      "in": 0.8,
+      "out": 2.15
+    },
+    {
+      "file": "TAP07-C05.mp4",
+      "in": 2.86,
+      "out": 4.06
+    },
+    {
+      "file": "TAP07-C05.mp4",
+      "in": 4.22,
+      "out": 9.86
+    },
+    {
+      "file": "TAP07-C06.mp4",
+      "in": 0.0,
+      "out": 3.97,
+      "_ghi": "TẠM – chờ gen lại"
+    },
+    {
+      "file": "TAP07-C06.mp4",
+      "in": 4.22,
+      "out": 7.92
+    },
+    {
+      "file": "TAP07-C07.mp4",
+      "in": 0.5,
+      "out": 2.65
+    },
+    {
+      "file": "TAP07-C07.mp4",
+      "in": 2.93,
+      "out": 9.92
+    },
+    {
+      "file": "TAP07-C08.mp4",
+      "in": 0.78,
+      "out": 4.0,
+      "_ghi": "Flow nuốt câu 'Ông cứ đổ tại tôi!'"
+    },
+    {
+      "file": "TAP07-C08.mp4",
+      "in": 4.26,
+      "out": 5.85
+    },
+    {
+      "file": "TAP07-C09.mp4",
+      "in": 0.0,
+      "chu": [
+        {
+          "kieu": "chot",
+          "dong": [
+            "CHẮN KÍN GIÓ SÁT NỀN"
+          ],
+          "co": 48,
+          "tu": 2.0,
+          "y": 1150,
+          "den": 3.5
+        },
+        {
+          "kieu": "chot",
+          "dong": [
+            "CHẮN KÍN GIÓ SÁT NỀN",
+            "LÓT RƠM KHÔ THẬT DÀY"
+          ],
+          "co": 48,
+          "tu": 3.25,
+          "y": 1150,
+          "den": 5.02
+        },
+        {
+          "kieu": "chot",
+          "dong": [
+            "CHẮN KÍN GIÓ SÁT NỀN",
+            "LÓT RƠM KHÔ THẬT DÀY",
+            "NHÌN HEO NẰM, CHỈNH BÓNG"
+          ],
+          "co": 48,
+          "tu": 4.77,
+          "y": 1150
+        }
+      ],
+      "out": 7.95
+    },
+    {
+      "file": "TAP07-C10.mp4",
+      "in": 0.0,
+      "out": 4.66
+    },
+    {
+      "file": "TAP07-C10.mp4",
+      "in": 5.14,
+      "out": 9.88
+    },
+    {
+      "file": "TAP07-C11.mp4",
+      "in": 0.68,
+      "out": 3.7,
+      "chu": [
+        {
+          "kieu": "luu",
+          "noi": "LƯU LẠI, RÉT NÀY CẦN ĐẤY",
+          "tu": 1.34,
+          "y": 1300
+        }
+      ]
+    }
+  ],
+  "endcard": {
+    "giay": 1.8,
+    "tieu_de": "Ô ÚM MÙA RÉT",
+    "y": [
+      [
+        "Chắn gió sát nền",
+        "chừa khe thoáng phía trên"
+      ],
+      [
+        "Lót rơm khô thật dày",
+        "nền ô úm luôn khô"
+      ],
+      [
+        "Nhiệt kế ngang chỗ nằm",
+        "tuần đầu ~32°C, mỗi tuần hạ dần"
+      ],
+      [
+        "Bóng treo bằng xích",
+        "cách nền ~50–60 cm, xa rơm"
+      ],
+      [
+        "Chồng đống thì hạ bóng",
+        "tránh xa bóng thì nâng lên"
+      ],
+      [
+        "Đi lỏng: không tự đổ thuốc",
+        "báo thú y; bỏ bú, có máu, lả: gọi gấp"
+      ]
+    ],
+    "nut": "+ Theo dõi"
+  }
+}

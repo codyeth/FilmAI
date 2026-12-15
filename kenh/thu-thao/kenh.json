@@ -1,0 +1,33 @@
+{
+  "ten": "Thu Thảo - Cuộc sống chăn nuôi",
+  "linh_vuc": "chăn nuôi heo (gà, vịt sau)",
+  "kho": "kho-kien-thuc/heo",
+  "nguoi_xem": "bà con nông dân 40+ tuổi, nuôi nông hộ/trại nhỏ, xem trên điện thoại",
+  "nhan_vat_chinh": "thao",
+  "xung_ho": "em (Thảo) – bà con / các bác",
+  "logo": {
+    "file": "tai_kenh/avatar_kenh.jpg",
+    "tron": true,
+    "co": 150,
+    "vi_tri": "tren_phai",
+    "do_ro": 0.9
+  },
+  "watermark_an": {
+    "chu": "Thu Thảo - Cuộc sống chăn nuôi",
+    "do_ro": 0.05
+  },
+  "cta_mau": [
+    "Nhà bác nào từng gặp cảnh này chưa? Kể cho em với bà con nghe dưới bình luận nhé.",
+    "Theo bà con, lỗi tại bác Hai hay tại cái chuồng? Bình luận xem ai đúng nào.",
+    "Nhà mình đang xử lý chuyện này cách nào? Để lại bình luận cho em Thảo với mọi người cùng học.",
+    "Còn vướng chỗ nào cứ hỏi dưới video, em Thảo trả lời từng bác."
+  ],
+  "luu_video_mau": [
+    "Nhớ lưu video này lại, lúc chuồng nhà mình gặp chuyện là mở ra làm theo ngay.",
+    "Bà con bấm lưu lại nhé, mùa rét này kiểu gì cũng cần.",
+    "Lưu video lại kẻo quên mấy bước này đấy các bác."
+  ],
+  "dinh_dang_mac_dinh": "drama-ngan",
+  "output": "output/thuthao_cuocsongchannuoi<so>.mp4",
+  "thoi_luong": "khoảng 60 s (50–75 s)"
+}

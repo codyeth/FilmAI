@@ -1,0 +1,453 @@
+{
+  "ten": "Thu Thảo chăn nuôi – Tập 7: Heo con đi lỏng mùa rét, chưa vội đổ thuốc: ô úm đã ấm chưa? (chắn gió sát nền, rơm khô dày, bóng treo xích, nhìn heo nằm mà chỉnh; ~66–70 s)",
+  "ma": "tap07",
+  "khung": {
+    "kieu_hinh": "live-action photorealistic farm story filmed in a real small family pig pen in a Northern Vietnam village, with real Vietnamese people and real pigs, like a real unedited phone video, not animation and not cartoon. Real-world physics: the heat lamp hangs straight down on its iron chain and only moves when a hand moves the chain, loose straw falls and settles, piglets breathe, shiver and sleep exactly like real piglets. People stand only on the concrete walkway outside the low front brick wall and only lean over it with their arms; nobody climbs into the pen, nobody picks up or holds a piglet, nobody passes through a wall, the tarpaulin, a post or a pig, nobody slides or floats",
+    "anh_sang": "The same cold, grey, slightly misty early winter morning in every shot: soft, even, cool daylight from the open doorway on the right and through the blue tarpaulin; still bright enough that every face and every pig is well lit and sharp, never dark or murky. The red heat lamp only adds a small warm-red glow on the straw right under it; everything else keeps natural, neutral, true-to-life colours like an unedited phone video, the same in every shot: grey daylight, bright-blue tarpaulin, yellowed whitewash, grey concrete, golden straw, pink-white pigs; breath shows faintly in the cold air.",
+    "am_thanh": "Only natural farm sounds: the cold wind whistling softly, the blue tarpaulin flapping, piglets grunting softly and footsteps on the concrete. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken."
+  },
+  "anh": {
+    "bac": "CAST BAC HAI AO BONG",
+    "bacgai": "CAST BAC GAI HAI",
+    "thao": "TRANG PHUC CHUAN",
+    "um": "SET O NAI UM",
+    "um_sua": "SET O NAI UM DA SUA"
+  },
+  "nhan_vat": {
+    "bac": {
+      "ten": "Farmer Hai",
+      "ta": "a Vietnamese man around fifty, a sun-tanned square face with thick eyebrows and a few wrinkles, short black hair greying at the temples",
+      "ao": "a faded khaki-brown quilted padded winter jacket buttoned up over a brown collared shirt, black trousers and tall black rubber boots",
+      "giong": "his loud, slightly rough middle-aged male voice"
+    },
+    "bacgai": {
+      "ten": "Farmer Hai's wife",
+      "ta": "a slim, small Vietnamese countrywoman in her mid-fifties with a long oval sun-tanned face, high cheekbones, fine wrinkles at the eyes and mouth, sharp lively eyes and slightly raised eyebrows, black hair streaked with grey tied in a neat low bun",
+      "ao": "a dark plum-red quilted padded jacket buttoned up with a stand collar, a cream turtleneck sweater underneath, an ash-grey knitted scarf wrapped around the neck, wide black cotton trousers and moss-green knee-high rubber boots",
+      "giong": "her quick, sharp, slightly shrill countrywoman's voice"
+    },
+    "thao": {
+      "ten": "Ms Thao",
+      "chuan": "thao"
+    }
+  },
+  "boi_canh": {
+    "um": {
+      "ta": "The very same small family farrowing pen as in the place reference image, in a Northern Vietnam village: a low front brick wall about one metre high, painted with old yellowed whitewash, beside a narrow dry concrete walkway; a low grey corrugated fibre-cement roof on wooden beams. The left side of the pen is a bright-blue plastic tarpaulin tied with rope to bamboo posts; its bottom edge hangs a hand's width above the floor. The piglet corner is the front-left corner of the pen, right behind the low front wall: the low wall in front, the blue tarpaulin on the left, and one low wooden divider board on the right with a gap at the bottom for the piglets to pass. One red infrared heat lamp in a metal reflector hood hangs on an iron chain from the wooden beam right above the piglet corner, its thin black power cord running loosely beside the chain, the spare end of the chain hooked on a nail in the beam within reach from the walkway. One pink-white sow lies on her side in the back half of the pen, far from the corner, and stays lying there. Exactly ten small pink-white piglets about ten days old, all the same size in every shot. At the right end of the walkway an open doorway leads out to the village lane, with green bamboo and trees in the mist outside."
+    },
+    "um_sua": {
+      "ta": "The very same small family farrowing pen as in the place reference image, in a Northern Vietnam village: a low front brick wall about one metre high, painted with old yellowed whitewash, beside a narrow dry concrete walkway; a low grey corrugated fibre-cement roof on wooden beams. The left side of the pen is a bright-blue plastic tarpaulin tied with rope to bamboo posts; its bottom edge hangs a hand's width above the floor. The piglet corner is the front-left corner of the pen, right behind the low front wall: the low wall in front, the blue tarpaulin on the left, and one low wooden divider board on the right with a gap at the bottom for the piglets to pass. One red infrared heat lamp in a metal reflector hood hangs on an iron chain from the wooden beam right above the piglet corner, its thin black power cord running loosely beside the chain, the spare end of the chain hooked on a nail in the beam within reach from the walkway. One pink-white sow lies on her side in the back half of the pen, far from the corner, and stays lying there. Exactly ten small pink-white piglets about ten days old, all the same size in every shot. At the right end of the walkway an open doorway leads out to the village lane, with green bamboo and trees in the mist outside. It is the next morning, after the piglet corner has been fixed."
+    }
+  },
+  "clip": [
+    {
+      "id": "C01",
+      "sec": 8,
+      "canh": "um",
+      "nguoi": [
+        "bacgai",
+        "bac"
+      ],
+      "vi_tri": {
+        "bacgai": "trai",
+        "bac": "giua"
+      },
+      "giu": [
+        "Everyone stands on the concrete walkway outside the low front brick wall for the whole clip and keeps the same spot; nobody climbs into the pen and nobody touches a piglet.",
+        "Before the fix: in the piglet corner there is only a thin, flattened, damp, dark layer of old straw on wet grey concrete; the red lamp hangs high on its chain, about 1.2 metres above the floor; the ten piglets lie piled on top of each other in one tight heap in the middle of the corner, shivering; the bottom of the blue tarpaulin flaps in the wind. On the walkway at the left end: the one wooden board leaning against the low wall and the one tied bundle of dry golden straw on the ground.",
+        "A few small pale-yellow watery smears on the wet concrete near the corner and a few piglets' rear ends a little soiled, seen only from a medium distance, never in close-up.",
+        "Both people's hands are empty for the whole clip."
+      ],
+      "shots": [
+        {
+          "khung": "a medium shot at eye level from the walkway over the low front wall: in the lower part of the frame the piglet corner with the ten piglets piled up and shivering under the red lamp hanging high; Farmer Hai's wife on the left of the frame leans over the low wall and looks down at them",
+          "giay": 5,
+          "hanh_dong": "her eyes widen, she straightens up with a start, points down at the piglets with her right hand and turns her head to the right to call her husband",
+          "thoai": {
+            "ai": "bacgai",
+            "cach": "alarmed, calling out loudly",
+            "noi": "Ông ơi, cả ổ heo con đi lỏng hết rồi! Mới mười ngày tuổi, thế này còi cả lứa mất!"
+          }
+        },
+        {
+          "khung": "a medium two-shot at eye level on the walkway: Farmer Hai has just walked in from the right and stops in the centre beside his wife, who stands on the left; both look down over the low wall into the piglet corner",
+          "hanh_dong": "he leans forward a little, looks at the shivering heap of piglets and grimaces, shaking his head; his wife stays silent with lips closed",
+          "thoai": {
+            "ai": "bac",
+            "cach": "dismayed",
+            "noi": "Chết thật! Bết hết cả đít thế kia!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "sec": 8,
+      "canh": "um",
+      "nguoi": [
+        "bac",
+        "bacgai"
+      ],
+      "vi_tri": {
+        "bacgai": "trai",
+        "bac": "giua"
+      },
+      "giu": [
+        "Everyone stands on the concrete walkway outside the low front brick wall for the whole clip and keeps the same spot; nobody climbs into the pen and nobody touches a piglet.",
+        "Before the fix: in the piglet corner there is only a thin, flattened, damp, dark layer of old straw on wet grey concrete; the red lamp hangs high on its chain, about 1.2 metres above the floor; the ten piglets lie piled on top of each other in one tight heap in the middle of the corner, shivering; the bottom of the blue tarpaulin flaps in the wind. On the walkway at the left end: the one wooden board leaning against the low wall and the one tied bundle of dry golden straw on the ground.",
+        "Both people's hands are empty for the whole clip."
+      ],
+      "shots": [
+        {
+          "khung": "a medium two-shot at eye level on the walkway: Farmer Hai's wife on the left, Farmer Hai in the centre turned toward her; behind them over the low wall the piglet corner and, at the back of the pen, the sow lying on her side",
+          "giay": 4,
+          "hanh_dong": "he turns to his wife and points over the low wall toward the sow lying at the back of the pen, then jabs his finger at his wife; she listens with lips closed",
+          "thoai": {
+            "ai": "bac",
+            "cach": "blaming her, sure of himself",
+            "noi": "Tại bà đổi cám lạ cho nái, sữa độc, con bú vào là tháo dạ."
+          }
+        },
+        {
+          "khung": "a medium shot at eye level onto Farmer Hai's wife on the left, Farmer Hai partly visible in the centre, listening",
+          "hanh_dong": "she waves her hand dismissively, then turns her shoulders toward the doorway on the right as if about to go out and buy something, but stays in her spot; Farmer Hai stays silent with lips closed",
+          "thoai": {
+            "ai": "bacgai",
+            "cach": "brushing him off, impatient",
+            "noi": "Độc gì mà độc! Mua thuốc về đổ cho cả ổ là xong!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "sec": 8,
+      "canh": "um",
+      "nguoi": [
+        "thao",
+        "bacgai",
+        "bac"
+      ],
+      "vi_tri": {
+        "bacgai": "trai",
+        "bac": "giua",
+        "thao": "phai"
+      },
+      "giu": [
+        "The outfit photo was shot in a different barn; IGNORE its background: NO metal truss roof, NO ventilation fans, NO steel pen rails; the only place is this small family pen.",
+        "Ms Thao wears white rubber rain boots, mid-calf high, under her trouser hems in every frame; never black shoes.",
+        "Farmer Hai's wife and Farmer Hai stand on the walkway in their usual spots for the whole clip. Ms Thao comes in from the village lane through the doorway on the right and stops on the walkway on the right, next to Farmer Hai. Everybody's hands are empty; nobody climbs into the pen and nobody touches a piglet.",
+        "Before the fix: in the piglet corner there is only a thin, flattened, damp, dark layer of old straw on wet grey concrete; the red lamp hangs high on its chain, about 1.2 metres above the floor; the ten piglets lie piled on top of each other in one tight heap in the middle of the corner, shivering; the bottom of the blue tarpaulin flaps in the wind. On the walkway at the left end: the one wooden board leaning against the low wall and the one tied bundle of dry golden straw on the ground."
+      ],
+      "shots": [
+        {
+          "khung": "a medium-wide shot at eye level along the walkway toward the open doorway on the right: Farmer Hai's wife on the left and Farmer Hai in the centre; through the doorway Ms Thao is walking past along the misty village lane; it is a small open-sided village shed in daylight, the misty village sky and green bamboo and trees visible through the open doorway on the right, NOT inside a large closed barn, no long indoor aisle",
+          "giay": 3.5,
+          "hanh_dong": "the wife sees her, waves her hand high to call her in; Ms Thao turns and walks in through the doorway, lips closed; Farmer Hai stays silent with lips closed",
+          "thoai": {
+            "ai": "bacgai",
+            "cach": "relieved, calling out warmly",
+            "noi": "Thảo ơi, vào xem hộ bác, ông ấy bảo sữa độc!"
+          }
+        },
+        {
+          "khung": "a medium shot at eye level onto Ms Thao standing on the walkway on the right, next to Farmer Hai, looking down over the low wall into the piglet corner with the piled-up piglets and the red lamp hanging high",
+          "hanh_dong": "she nods a quick greeting to them, then looks at the heap of piglets, her brows draw together a little; she points down at the piglet heap with her open hand and looks back at the wife",
+          "thoai": {
+            "ai": "thao",
+            "cach": "friendly, then gently concerned",
+            "noi": "Cháu đây ạ. Ơ, heo con nằm chồng đống, run thế kia là rét đấy bác."
+          }
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "sec": 10,
+      "canh": "um",
+      "nguoi": [
+        "thao",
+        "bacgai",
+        "bac"
+      ],
+      "vi_tri": {
+        "bacgai": "trai",
+        "bac": "giua",
+        "thao": "phai"
+      },
+      "giu": [
+        "The outfit photo was shot in a different barn; IGNORE its background: NO metal truss roof, NO ventilation fans, NO steel pen rails; the only place is this small family pen.",
+        "Ms Thao wears white rubber rain boots, mid-calf high, under her trouser hems in every frame; never black shoes.",
+        "Everyone stands on the concrete walkway outside the low front brick wall for the whole clip and keeps the same spot; nobody climbs into the pen and nobody touches a piglet.",
+        "Before the fix: in the piglet corner there is only a thin, flattened, damp, dark layer of old straw on wet grey concrete; the red lamp hangs high on its chain, about 1.2 metres above the floor; the ten piglets lie piled on top of each other in one tight heap in the middle of the corner, shivering; the bottom of the blue tarpaulin flaps in the wind. On the walkway at the left end: the one wooden board leaning against the low wall and the one tied bundle of dry golden straw on the ground.",
+        "Farmer Hai's hand only goes into the empty air under the lamp: he never touches a piglet, the lamp or the chain. Ms Thao's hands are empty; Farmer Hai's wife's hands are empty."
+      ],
+      "shots": [
+        {
+          "khung": "a medium shot at eye level onto Farmer Hai in the centre, leaning over the low front wall toward the piglet corner, Ms Thao at the right edge of the frame, listening",
+          "giay": 3,
+          "hanh_dong": "he reaches one bare hand into the empty air under the red lamp, holds it there a moment, pulls it back, straightens up and says it with total confidence",
+          "thoai": {
+            "ai": "bac",
+            "cach": "sure of himself, a bit stubborn",
+            "noi": "Rét đâu! Tôi thò tay thấy ấm này."
+          }
+        },
+        {
+          "khung": "a medium shot at eye level onto Ms Thao on the right, facing Farmer Hai, the piglet corner beside them over the low wall",
+          "hanh_dong": "she smiles kindly and shakes her head, then points down over the low wall at the piglets lying on the cold floor, and on 'treo nhiệt kế' she holds her open hand low, at the height where the piglets lie; small nods on the key words",
+          "thoai": {
+            "ai": "thao",
+            "cach": "kind, like sharing her own experience",
+            "noi": "Tay mình ấm chứ heo con chưa ấm đâu bác. Nhà cháu treo nhiệt kế sát chỗ chúng nằm, tuần đầu chừng ba hai độ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "sec": 10,
+      "canh": "um",
+      "nguoi": [
+        "thao",
+        "bacgai",
+        "bac"
+      ],
+      "vi_tri": {
+        "bacgai": "trai",
+        "bac": "giua",
+        "thao": "phai"
+      },
+      "giu": [
+        "The outfit photo was shot in a different barn; IGNORE its background: NO metal truss roof, NO ventilation fans, NO steel pen rails; the only place is this small family pen.",
+        "Ms Thao wears white rubber rain boots, mid-calf high, under her trouser hems in every frame; never black shoes.",
+        "Everyone stands on the concrete walkway outside the low front brick wall for the whole clip and keeps the same spot; nobody climbs into the pen and nobody touches a piglet.",
+        "Before the fix: in the piglet corner there is only a thin, flattened, damp, dark layer of old straw on wet grey concrete; the red lamp hangs high on its chain, about 1.2 metres above the floor; the ten piglets lie piled on top of each other in one tight heap in the middle of the corner, shivering; the bottom of the blue tarpaulin flaps in the wind. On the walkway at the left end: the one wooden board leaning against the low wall and the one tied bundle of dry golden straw on the ground.",
+        "Everybody's hands are empty for the whole clip."
+      ],
+      "shots": [
+        {
+          "khung": "a medium shot at eye level onto Farmer Hai's wife on the left, turned toward Ms Thao, Farmer Hai in the centre listening; the piglet corner over the low wall beside them",
+          "giay": 2.5,
+          "hanh_dong": "she clasps her hands in front of her and leans a little toward Ms Thao, worried",
+          "thoai": {
+            "ai": "bacgai",
+            "cach": "worried, asking for advice",
+            "noi": "Có phải mua thuốc không cháu?"
+          }
+        },
+        {
+          "khung": "a medium shot at eye level onto Ms Thao on the right, facing the wife",
+          "hanh_dong": "her face turns serious; she speaks slowly and firmly with one small open-hand gesture, glancing once at the piglets and back at the wife",
+          "thoai": {
+            "ai": "thao",
+            "cach": "serious, slow and firm",
+            "noi": "Bác đừng tự đổ thuốc. Giữ ấm, giữ khô ngay, báo thú y sang xem. Con nào bỏ bú, phân có máu, lả đi là gọi gấp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "sec": 8,
+      "canh": "um",
+      "nguoi": [
+        "thao",
+        "bacgai",
+        "bac"
+      ],
+      "vi_tri": {
+        "bacgai": "trai",
+        "bac": "giua",
+        "thao": "phai"
+      },
+      "giu": [
+        "The outfit photo was shot in a different barn; IGNORE its background: NO metal truss roof, NO ventilation fans, NO steel pen rails; the only place is this small family pen.",
+        "Ms Thao wears white rubber rain boots, mid-calf high, under her trouser hems in every frame; never black shoes.",
+        "Everyone stands on the concrete walkway outside the low front brick wall for the whole clip and keeps the same spot; nobody climbs into the pen and nobody touches a piglet.",
+        "Before the fix: in the piglet corner there is only a thin, flattened, damp, dark layer of old straw on wet grey concrete; the red lamp hangs high on its chain, about 1.2 metres above the floor; the ten piglets lie piled on top of each other in one tight heap in the middle of the corner, shivering; the bottom of the blue tarpaulin flaps in the wind. On the walkway at the left end: the one wooden board leaning against the low wall and the one tied bundle of dry golden straw on the ground.",
+        "Exactly one wooden board and exactly one straw bundle. In shot 1 nobody holds anything. In shot 2 the wife bends down and picks up the straw bundle from the walkway with both arms, and Farmer Hai lifts the wooden board from where it leans against the low wall and holds it upright with both hands. Ms Thao's hands are empty."
+      ],
+      "shots": [
+        {
+          "khung": "a medium shot at eye level onto Ms Thao on the right, the piglet corner over the low wall beside her, the bottom of the blue tarpaulin flapping in the wind",
+          "giay": 5.5,
+          "hanh_dong": "she laughs softly as if remembering her own old mistake, then points at the bottom edge of the blue tarpaulin where the wind blows in, then at the thin damp straw",
+          "thoai": {
+            "ai": "thao",
+            "cach": "friendly, like telling a story from her own farm",
+            "noi": "Nhà cháu dạo trước cũng thế. Gió lùa sát nền, rơm lại ẩm. Cháu chắn kín ván, thay rơm khô thật dày."
+          }
+        },
+        {
+          "khung": "a medium two-shot at eye level onto Farmer Hai's wife on the left and Farmer Hai in the centre, on the walkway",
+          "hanh_dong": "she nods, bends down and picks up the straw bundle in her arms; behind her Farmer Hai silently lifts the wooden board, lips closed",
+          "thoai": {
+            "ai": "bacgai",
+            "cach": "convinced, eager",
+            "noi": "Ừ nhỉ, để bác thay luôn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "sec": 10,
+      "canh": "um",
+      "nguoi": [
+        "thao",
+        "bacgai",
+        "bac"
+      ],
+      "vi_tri": {
+        "bacgai": "trai",
+        "bac": "giua",
+        "thao": "phai"
+      },
+      "giu": [
+        "The outfit photo was shot in a different barn; IGNORE its background: NO metal truss roof, NO ventilation fans, NO steel pen rails; the only place is this small family pen.",
+        "Ms Thao wears white rubber rain boots, mid-calf high, under her trouser hems in every frame; never black shoes.",
+        "Everyone stands on the concrete walkway outside the low front brick wall for the whole clip and keeps the same spot; nobody climbs into the pen and nobody touches a piglet.",
+        "Now the one wooden board already stands upright inside the piglet corner, pressed along the bottom of the blue tarpaulin, put in over the low wall. The wife holds the opened straw bundle in her left arm and drops handfuls of dry golden straw over the low wall into the corner, where the straw piles up thick; the piglets still lie close together under the lamp. Farmer Hai holds the iron chain of the lamp in both hands; the lamp only moves slowly down and never swings or touches the straw. Ms Thao's hands are empty.",
+        "Only the iron chain holds the lamp; the power cord hangs loosely beside it."
+      ],
+      "am_thanh": "Only natural farm sounds: the cold wind whistling softly, the blue tarpaulin flapping, piglets grunting softly, the iron chain clinking and footsteps on the concrete. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+      "shots": [
+        {
+          "khung": "a medium shot at eye level onto Farmer Hai in the centre, his wife on the left spreading straw; above the piglet corner the red lamp on its iron chain and the nail on the wooden beam",
+          "giay": 3,
+          "hanh_dong": "he unhooks the spare end of the chain from the nail on the beam, holds the chain in both hands and lets the lamp down a little, looking at Ms Thao eagerly; his wife keeps spreading straw, lips closed",
+          "thoai": {
+            "ai": "bac",
+            "cach": "eager, pleased with his idea",
+            "noi": "Thế hạ sát xuống cho ấm hẳn nhé?"
+          }
+        },
+        {
+          "khung": "a medium shot at eye level onto Ms Thao on the right, facing Farmer Hai, the lamp on its chain above the corner beside them",
+          "hanh_dong": "she waves her hand no with a laugh, points up at the lamp, then holds her flat hand about half a metre above the straw, then points down at the piglets; Farmer Hai stops lowering and hooks the chain back on the nail, the lamp now about half a metre above the straw, lips closed",
+          "thoai": {
+            "ai": "thao",
+            "cach": "laughing, then warm and clear",
+            "noi": "Sát quá bỏng lưng, cháy rơm đấy bác. Cháu treo xích, cách nền chừng nửa mét. Chúng nằm tránh xa bóng là nóng, kéo lên."
+          }
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "sec": 6,
+      "canh": "um_sua",
+      "nguoi": [
+        "bacgai",
+        "bac"
+      ],
+      "vi_tri": {
+        "bacgai": "trai",
+        "bac": "giua"
+      },
+      "giu": [
+        "Everyone stands on the concrete walkway outside the low front brick wall for the whole clip and keeps the same spot; nobody climbs into the pen and nobody touches a piglet.",
+        "After the fix: the one wooden board stands upright inside the piglet corner, pressed tight along the bottom of the blue tarpaulin, so no wind comes in under it and the tarpaulin hangs still; the corner floor is covered with a thick, fluffy layer of dry golden straw; the red lamp hangs lower on its chain, about half a metre above the straw, never touching it; the ten piglets lie close together side by side on the straw under the lamp, legs stretched out, sleeping peacefully, not piled up and not spread far away. The sow lies quietly in the same spot.",
+        "Both lean their forearms on the top of the low wall, hands empty, for the whole clip."
+      ],
+      "am_thanh": "Only natural farm sounds: the cold wind softly outside, piglets grunting softly in their sleep. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+      "shots": [
+        {
+          "khung": "a medium shot at eye level from the walkway: in the lower part of the frame, over the low wall, the fixed piglet corner with the ten piglets sleeping stretched out side by side on thick dry straw under the low red lamp; Farmer Hai's wife on the left and Farmer Hai in the centre lean on the wall looking in",
+          "giay": 3.5,
+          "hanh_dong": "she smiles at the sleeping piglets, then gives her husband a teasing sideways look and speaks softly so as not to wake them; he stays silent with lips closed",
+          "thoai": {
+            "ai": "bacgai",
+            "cach": "softly, pleased and teasing",
+            "noi": "Ông xem, sáng ra duỗi cả rồi. Ông cứ đổ tại tôi!"
+          }
+        },
+        {
+          "khung": "a medium two-shot at eye level onto Farmer Hai in the centre and his wife on the left, leaning on the low wall",
+          "hanh_dong": "he scratches the back of his head, grins and teases her back; she covers her mouth and laughs without a sound, lips closed",
+          "thoai": {
+            "ai": "bac",
+            "cach": "sheepish, teasing back",
+            "noi": "Thế bà đòi đổ thuốc thì sao?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "sec": 8,
+      "canh": "um_sua",
+      "nguoi": [
+        "thao"
+      ],
+      "vi_tri": {
+        "thao": "giua"
+      },
+      "giu": [
+        "The outfit photo was shot in a different barn; IGNORE its background: NO metal truss roof, NO ventilation fans, NO steel pen rails; the only place is this small family pen.",
+        "Ms Thao wears white rubber rain boots, mid-calf high, under her trouser hems in every frame; never black shoes.",
+        "Ms Thao's hands are empty; she holds nothing; she stays standing in one spot on the walkway in front of the low wall.",
+        "After the fix: the one wooden board stands upright inside the piglet corner, pressed tight along the bottom of the blue tarpaulin, so no wind comes in under it and the tarpaulin hangs still; the corner floor is covered with a thick, fluffy layer of dry golden straw; the red lamp hangs lower on its chain, about half a metre above the straw, never touching it; the ten piglets lie close together side by side on the straw under the lamp, legs stretched out, sleeping peacefully, not piled up and not spread far away. The sow lies quietly in the same spot."
+      ],
+      "am_thanh": "Only natural farm sounds: the cold wind softly outside, piglets grunting softly in their sleep. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+      "khung": "a medium close-up at chest height onto Ms Thao standing on the concrete walkway in front of this small family pen, looking straight into the camera and talking to the viewer; behind her, clearly visible over the low whitewashed brick wall on the left: the piglet corner with the wooden board along the bottom of the bright-blue tarpaulin, the thick dry golden straw, the red heat lamp hanging low on its iron chain and the ten piglets sleeping stretched out side by side under it; the low grey corrugated fibre-cement roof on wooden beams above, exactly as in the place reference image; it is a small open-sided village shed in daylight, the misty village sky and green bamboo and trees visible through the open doorway on the right, NOT inside a large closed barn, no long indoor aisle",
+      "hanh_dong": "on 'chắn kín gió sát nền' she half turns and points with her open hand back at the wooden board along the bottom of the blue tarpaulin behind her; on 'bóng treo xích' she points up at the low red lamp on its chain; then she turns back to the camera; small nods on the key words; she never counts on her fingers",
+      "thoai": {
+        "ai": "thao",
+        "cach": "warm and clear, like advising a neighbour",
+        "noi": "Trời rét bà con nhớ nhé: ô úm chắn kín gió sát nền, lót rơm khô. Bóng treo xích, nhìn heo con nằm mà nâng hạ."
+      }
+    },
+    {
+      "id": "C10",
+      "sec": 10,
+      "canh": "um_sua",
+      "nguoi": [
+        "thao"
+      ],
+      "vi_tri": {
+        "thao": "giua"
+      },
+      "giu": [
+        "The outfit photo was shot in a different barn; IGNORE its background: NO metal truss roof, NO ventilation fans, NO steel pen rails; the only place is this small family pen.",
+        "Ms Thao wears white rubber rain boots, mid-calf high, under her trouser hems in every frame; never black shoes.",
+        "Ms Thao's hands are empty; she holds nothing; she stays standing in one spot on the walkway in front of the low wall.",
+        "After the fix: the one wooden board stands upright inside the piglet corner, pressed tight along the bottom of the blue tarpaulin, so no wind comes in under it and the tarpaulin hangs still; the corner floor is covered with a thick, fluffy layer of dry golden straw; the red lamp hangs lower on its chain, about half a metre above the straw, never touching it; the ten piglets lie close together side by side on the straw under the lamp, legs stretched out, sleeping peacefully, not piled up and not spread far away. The sow lies quietly in the same spot."
+      ],
+      "am_thanh": "Only natural farm sounds: the cold wind softly outside, piglets grunting softly in their sleep. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+      "khung": "a medium close-up at chest height onto Ms Thao standing on the concrete walkway in front of this small family pen, looking straight into the camera and talking to the viewer; behind her, clearly visible over the low whitewashed brick wall on the left: the piglet corner with the wooden board along the bottom of the bright-blue tarpaulin, the thick dry golden straw, the red heat lamp hanging low on its iron chain and the ten piglets sleeping stretched out side by side under it; the low grey corrugated fibre-cement roof on wooden beams above, exactly as in the place reference image; it is a small open-sided village shed in daylight, the misty village sky and green bamboo and trees visible through the open doorway on the right, NOT inside a large closed barn, no long indoor aisle",
+      "hanh_dong": "on the warning she looks serious, glances back over her shoulder at the sleeping piglets behind her and points at them with her open hand, then shakes her head slightly; then her face brightens, she tilts her head a little and asks the viewer; on the last sentence she opens her hand and gestures gently downward toward the bottom of the frame; a warm smile at the end",
+      "thoai": {
+        "ai": "thao",
+        "cach": "serious on the warning, then friendly and inviting",
+        "noi": "Heo con mà rét, ẩm là dễ đi lỏng, còi cọc, rất nguy hiểm đó ạ. Nhà các bác úm bằng bóng hay tấm sưởi? Cùng bình luận xuống phía dưới video nha."
+      }
+    },
+    {
+      "id": "C11",
+      "sec": 6,
+      "canh": "um_sua",
+      "nguoi": [
+        "thao"
+      ],
+      "vi_tri": {
+        "thao": "giua"
+      },
+      "giu": [
+        "The outfit photo was shot in a different barn; IGNORE its background: NO metal truss roof, NO ventilation fans, NO steel pen rails; the only place is this small family pen.",
+        "Ms Thao wears white rubber rain boots, mid-calf high, under her trouser hems in every frame; never black shoes.",
+        "Ms Thao's hands are empty; she holds nothing; she stays standing in one spot on the walkway in front of the low wall.",
+        "After the fix: the one wooden board stands upright inside the piglet corner, pressed tight along the bottom of the blue tarpaulin, so no wind comes in under it and the tarpaulin hangs still; the corner floor is covered with a thick, fluffy layer of dry golden straw; the red lamp hangs lower on its chain, about half a metre above the straw, never touching it; the ten piglets lie close together side by side on the straw under the lamp, legs stretched out, sleeping peacefully, not piled up and not spread far away. The sow lies quietly in the same spot."
+      ],
+      "am_thanh": "Only natural farm sounds: the cold wind softly outside, piglets grunting softly in their sleep. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+      "khung": "a medium close-up at chest height onto Ms Thao standing on the concrete walkway in front of this small family pen, looking straight into the camera and talking to the viewer; behind her, clearly visible over the low whitewashed brick wall on the left: the piglet corner with the wooden board along the bottom of the bright-blue tarpaulin, the thick dry golden straw, the red heat lamp hanging low on its iron chain and the ten piglets sleeping stretched out side by side under it; the low grey corrugated fibre-cement roof on wooden beams above, exactly as in the place reference image; it is a small open-sided village shed in daylight, the misty village sky and green bamboo and trees visible through the open doorway on the right, NOT inside a large closed barn, no long indoor aisle",
+      "hanh_dong": "she smiles brightly, nods gently, her hands resting together in front of her waist; on 'lưu video' she gives one small nod; she stays in one spot",
+      "thoai": {
+        "ai": "thao",
+        "cach": "bright and warm",
+        "noi": "Bà con thấy hay, hữu ích nhớ lưu video lại nhé."
+      }
+    }
+  ]
+}

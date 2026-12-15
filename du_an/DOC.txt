@@ -1,0 +1,1 @@
+Mỗi dự án một thư mục: du_an/<ma>/kich_ban.json (+ dung.json, clips/). Xem mẫu ở vi_du/.

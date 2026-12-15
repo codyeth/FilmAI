@@ -1,0 +1,42 @@
+[
+ {
+  "id": "QC01-C01",
+  "name": "QC01-C01",
+  "prompt": "9:16 vertical live-action photorealistic product commercial, clean and premium. One short scene in a single place, told in one single continuous shot; the same place and the same light in every shot. Bright, clear, even light on every face and every corner, like a well-lit daytime place. Natural true-to-life colours.\n\nA bright, airy modern office corner in the morning: a light oak desk by a large window, a small green plant in a white pot, soft daylight from the window on the left. The background wall is exactly as in the place reference image: a plain warm-white wall with nothing on it.\n\nThe first reference image shows the thermos bottle: a slim matte sage-green stainless-steel thermos bottle with a brushed silver cap. Keep its exact shape, colours and details as in that image; in the video there is exactly one of it. The second reference image shows the place itself, empty: keep its layout, furniture, walls and colours exactly as in that image.\n\nExactly one thermos bottle stands upright on the desk for the whole clip.\n\nA slow push-in close-up at desk height onto the thermos bottle, the window light rimming its edge. A thin wisp of steam rises from the open top of the bottle, its silver cap lying beside it, the plant leaves move gently in the background.\n\nSoft morning office ambience, a faint ceramic clink. No background music. No subtitles, no captions, no on-screen text, no logos. Every voice speaks Vietnamese with a natural Northern Hanoi accent.",
+  "duration": 6,
+  "sec": 6,
+  "refs": [
+   "SP BINH GIU NHIET",
+   "SET VAN PHONG"
+  ],
+  "res": "720p",
+  "credit": 10
+ },
+ {
+  "id": "QC01-C02",
+  "name": "QC01-C02",
+  "prompt": "9:16 vertical live-action photorealistic product commercial, clean and premium. One short scene in a single place, told in one single continuous shot; the same place, the same light and the same people in every shot. Bright, clear, even light on every face and every corner, like a well-lit daytime place. Natural true-to-life colours. Real skin up close with visible pores, fine lines and a natural uneven tone, true to life and unretouched.\n\nA bright, airy modern office corner in the morning: a light oak desk by a large window, a small green plant in a white pot, soft daylight from the window on the left. The background wall is exactly as in the place reference image: a plain warm-white wall with nothing on it.\n\nThe first reference image shows Linh, who is a Vietnamese woman around twenty-six, a bright friendly face, shoulder-length straight black hair, wearing a cream knit cardigan over a white T-shirt; that image is a character sheet of this one person seen from several angles, and in the video this is one single person. The second reference image shows the thermos bottle: a slim matte sage-green stainless-steel thermos bottle with a brushed silver cap. Keep its exact shape, colours and details as in that image; in the video there is exactly one of it. The third reference image shows the place itself, empty: keep its layout, furniture, walls and colours exactly as in that image.\n\nExactly one person is here (Linh), only this one; each person appears only once and nobody is doubled. Everyone keeps the same face and clothes for the whole clip. Linh holds exactly one thermos bottle in her right hand for the whole clip; one white ceramic cup stands on the desk.\n\nA medium shot at eye level onto Linh sitting at the desk, framed from the waist up, her face sharp. She pours steaming tea from the thermos bottle into the white cup, looks into the camera and smiles. Linh speaks Vietnamese, cheerful and surprised, in her bright, friendly young-woman voice with a natural Northern Hanoi accent, every word clear, and says: Rót từ sáng mà tới chiều vẫn còn nóng hổi luôn. Only Linh speaks in this shot, and the line ends before the cut; everyone else stays silent with lips closed.\n\nSoft natural ambience only. No background music. No subtitles, no captions, no on-screen text, no logos. Only the lines written above are spoken. Every voice speaks Vietnamese with a natural Northern Hanoi accent.",
+  "duration": 8,
+  "sec": 8,
+  "refs": [
+   "CAST LINH",
+   "SP BINH GIU NHIET",
+   "SET VAN PHONG"
+  ],
+  "res": "720p",
+  "credit": 12
+ },
+ {
+  "id": "QC01-C03",
+  "name": "QC01-C03",
+  "prompt": "9:16 vertical live-action photorealistic product commercial, clean and premium. One short scene in a single place, told in one single continuous shot; the same place and the same light in every shot. Bright, clear, even light on every face and every corner, like a well-lit daytime place. Natural true-to-life colours.\n\nA bright, airy modern office corner in the morning: a light oak desk by a large window, a small green plant in a white pot, soft daylight from the window on the left. The background wall is exactly as in the place reference image: a plain warm-white wall with nothing on it.\n\nThe first reference image shows the thermos bottle: a slim matte sage-green stainless-steel thermos bottle with a brushed silver cap. Keep its exact shape, colours and details as in that image; in the video there is exactly one of it. The second reference image shows the place itself, empty: keep its layout, furniture, walls and colours exactly as in that image.\n\nExactly one thermos bottle stands upright on the desk for the whole clip, its silver cap closed.\n\nA slow orbit at desk height around the thermos bottle, ending on a clean front view with soft window light. The bottle stays perfectly still as the light glides across its matte surface. A voice from off screen (the narrator, a warm, confident young female voice-over) speaks Vietnamese, warm and confident, and says: Giữ ấm cả ngày dài, gọn trong tay bạn. Nobody appears on screen; the voice is only heard over the picture.\n\nSoft room ambience under the voice-over. No background music. No subtitles, no captions, no on-screen text, no logos. Only the lines written above are spoken. Every voice speaks Vietnamese with a natural Northern Hanoi accent.",
+  "duration": 8,
+  "sec": 8,
+  "refs": [
+   "SP BINH GIU NHIET",
+   "SET VAN PHONG"
+  ],
+  "res": "720p",
+  "credit": 12
+ }
+]

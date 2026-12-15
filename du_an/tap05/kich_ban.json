@@ -1,0 +1,397 @@
+{
+ "ten": "Thu Thảo chăn nuôi – Tập 5: Che kín cho ấm, cả ô heo ho sù sụ (mẹo: che kín chỗ heo nằm, hở khe trên nóc, dọn phân hằng ngày, sáng khom ngửi; ~60 s)",
+ "ma": "tap05",
+ "khung": {
+  "kieu_hinh": "live-action photorealistic farm story filmed on a real small family pig farm in a Northern Vietnam village, with real Vietnamese people and real pigs, like a real phone video shot at the farm, not animation and not cartoon. Everything moves with real-world physics: things fall straight down under gravity, heavy things look heavy, and the pigs move and behave exactly like real pigs",
+  "anh_sang": "Cold, grey, slightly misty winter morning light coming softly through the blue tarpaulin and the open doorway on the right; still clear and bright enough that every face and every pig is well lit and sharp, never dark or murky. Cool, true-to-life colours; people's breath shows faintly in the cold air.",
+  "am_thanh": "Only natural farm sounds: the pigs now and then giving a short dry cough or a sneeze like real pigs with a cold, soft grunts, footsteps on wet concrete and the tarpaulin rustling in the cold wind. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken."
+ },
+ "anh": {
+  "bac": "CAST BAC HAI AO BONG",
+  "bacgai": "CAST BAC GAI HAI",
+  "thao": "TRANG PHUC CHUAN",
+  "chuong": "SET CHUONG RET",
+  "chuong_ho": "SET CHUONG RET HO NOC"
+ },
+ "nhan_vat": {
+  "bac": {
+   "ten": "Farmer Hai",
+   "ta": "a Vietnamese man around fifty, a sun-tanned square face with thick eyebrows and a few wrinkles, short black hair greying at the temples",
+   "ao": "a faded khaki-brown quilted padded winter jacket buttoned up over a brown collared shirt, black trousers and tall black rubber boots",
+   "giong": "his loud, slightly rough middle-aged male voice"
+  },
+  "bacgai": {
+   "ten": "Farmer Hai's wife",
+   "ta": "a slim, small Vietnamese countrywoman in her mid-fifties with a long oval sun-tanned face, high cheekbones, fine wrinkles at the eyes and mouth, sharp lively eyes and slightly raised eyebrows, black hair streaked with grey tied in a neat low bun",
+   "ao": "a dark plum-red quilted padded jacket buttoned up with a stand collar, a cream turtleneck sweater underneath, an ash-grey knitted scarf wrapped around the neck, wide black cotton trousers and moss-green knee-high rubber boots",
+   "giong": "her quick, sharp, slightly shrill countrywoman's voice"
+  },
+  "thao": {
+   "ten": "Ms Thao",
+   "chuan": "thao"
+  }
+ },
+ "boi_canh": {
+  "chuong": {
+   "ta": "A small family pig pen in a Northern Vietnam village on a cold winter morning: low brick walls with old yellowed whitewash, a grey concrete floor sloping to a shallow drainage channel along the front, a narrow concrete walkway beside it, and a low grey fibre-cement roof on wooden beams. Old bright-blue plastic tarpaulin, tied with rope to bamboo posts, wraps all four sides, closed tight from the ground right up to the roof. Small droplets of condensed water cover the underside of the roof and the tarpaulin edges; the floor is damp, with manure and stale urine in the channel. Exactly five pink-white fattening pigs of about eighty-five kilograms, some huddled in one corner, and one concrete feed trough half full of light-brown mash. A bamboo broom, a shovel and a plastic bucket lean in the walkway corner. The doorway on the right is an opening in the tarpaulin with a strip of white lime powder on the ground across it.",
+   "tuong": "the old blue tarpaulin on bamboo posts above the low whitewashed brick wall"
+  },
+  "chuong_ho": {
+   "ta": "A small family pig pen in a Northern Vietnam village on a cold winter morning: low brick walls with old yellowed whitewash, a grey concrete floor sloping to a shallow drainage channel along the front, a narrow concrete walkway beside it, and a low grey fibre-cement roof on wooden beams. Old bright-blue plastic tarpaulin, tied with rope to bamboo posts, wraps all four sides, closed tight down to the ground; along the top, just under the roof, its top edge is lowered to leave one open horizontal gap about a hand's width high, showing the grey sky. Exactly five pink-white fattening pigs of about eighty-five kilograms and one concrete feed trough. A bamboo broom, a shovel and a plastic bucket lean in the walkway corner. The doorway on the right is an opening in the tarpaulin with a strip of white lime powder on the ground across it.",
+   "tuong": "the old blue tarpaulin on bamboo posts above the low whitewashed brick wall, with one open gap just under the roof"
+  }
+ },
+ "clip": [
+  {
+   "id": "C01",
+   "sec": 6,
+   "canh": "chuong",
+   "nguoi": [
+    "bacgai"
+   ],
+   "vi_tri": {
+    "bacgai": "giua"
+   },
+   "giu": [
+    "Farmer Hai's wife stands for the whole clip after stepping in; her hands are empty, she holds nothing.",
+    "The pigs only behave like real pigs: they lie, cough, sneeze and grunt."
+   ],
+   "khung": "a medium shot at eye level inside the pen: Farmer Hai's wife pushes aside the edge of the blue tarpaulin and steps into the pen; behind her several pigs lie huddled in the corner, coughing and sneezing again and again, and the feed trough is still half full",
+   "hanh_dong": "she stares at the coughing pigs in alarm, points at the half-full trough, then turns her head toward the doorway on the right and calls out loudly to someone outside the frame",
+   "thoai": {
+    "ai": "bacgai",
+    "cach": "alarmed and loud, calling out",
+    "noi": "Ông ơi! Cả ô ho sù sụ cả đêm, máng cám còn nguyên một nửa!"
+   }
+  },
+  {
+   "id": "C02",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac",
+    "bacgai"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "bacgai": "phai"
+   },
+   "giu": [
+    "This happens on the walkway right beside the wrapped pen; the coughing pigs are visible behind them.",
+    "Both people stand for the whole clip; nobody holds anything."
+   ],
+   "shots": [
+    {
+     "khung": "a medium two-shot at eye level: Farmer Hai has just walked in on the left; his wife on the right turns to face him and jabs her finger at him",
+     "giay": 3.5,
+     "hanh_dong": "she then flaps her hand at the blue tarpaulin wall as if it is not enough",
+     "thoai": {
+      "ai": "bacgai",
+      "cach": "accusing and sharp",
+      "noi": "Tại ông che hở chứ gì! Chiều phải quây thêm lớp bạt nữa."
+     }
+    },
+    {
+     "khung": "a medium shot at eye level onto Farmer Hai, his wife partly visible at the right edge of the frame, listening",
+     "hanh_dong": "he waves his hand dismissively, sweeps his arm toward the tarpaulin wrapped tight all around, then folds his arms and looks back at his wife",
+     "thoai": {
+      "ai": "bac",
+      "cach": "indignant and stubborn",
+      "noi": "Hở đâu mà hở! Kín mít bốn bề rồi. Tại trời rét đậm đấy chứ!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac",
+    "bacgai",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "bacgai": "giua",
+    "thao": "phai"
+   },
+   "giu": [
+    "Ms Thao wears short white rubber boots under her trouser hems.",
+    "Ms Thao's hands are empty; she holds nothing. Farmer Hai and his wife stand for the whole clip."
+   ],
+   "shots": [
+    {
+     "khung": "a medium-wide shot at eye level at the doorway on the right: Ms Thao, on her morning round of the village pens, steps in, her white rubber boots crossing the strip of white lime powder on the ground, and lifts the edge of the blue tarpaulin; Farmer Hai on the left and his wife in the middle turn round toward her",
+     "giay": 3,
+     "hanh_dong": "she looks from one to the other with a small, friendly frown",
+     "thoai": {
+      "ai": "thao",
+      "cach": "lightly teasing and curious",
+      "noi": "Hai bác sáng ra đã to tiếng thế?"
+     }
+    },
+    {
+     "khung": "a medium shot at eye level onto Ms Thao inside the pen",
+     "hanh_dong": "she crouches down so her face is level with the pigs' snouts, sniffs, narrows her eyes and wrinkles her nose at the sharp smell, then stands up, points at the water droplets on the underside of the roof and on the edge of the tarpaulin, and looks at Farmer Hai",
+     "thoai": {
+      "ai": "thao",
+      "cach": "wincing, then serious",
+      "noi": "Ôi, cay hết cả mắt. Bác xem, mái với vách đọng nước hết rồi này."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "Ms Thao wears short white rubber boots under her trouser hems.",
+    "Both people stand for the whole clip, facing each other; nobody holds anything."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level onto Farmer Hai on the left, Ms Thao at the right edge of the frame, listening",
+     "giay": 2.5,
+     "hanh_dong": "he frowns, scratches his head and looks at her doubtfully",
+     "thoai": {
+      "ai": "bac",
+      "cach": "doubtful, frowning",
+      "noi": "Không phải tại rét à cháu?"
+     }
+    },
+    {
+     "khung": "a medium shot at eye level onto Ms Thao on the right, facing Farmer Hai",
+     "hanh_dong": "she nods once, points down at the stale urine in the drainage channel, then raises her hand toward the blue tarpaulin closed tight up to the roof, looking at him the whole time",
+     "thoai": {
+      "ai": "thao",
+      "cach": "gentle, then serious",
+      "noi": "Che là đúng bác ạ. Nhưng kín mít thì khí khai không có lối ra, heo hít cả đêm."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "thao"
+   ],
+   "vi_tri": {
+    "thao": "giua"
+   },
+   "giu": [
+    "Ms Thao wears short white rubber boots under her trouser hems.",
+    "Exactly one manure shovel: Ms Thao holds it in her right hand in shot 1 only; in shot 2 the shovel leans against the wall and both her hands are free.",
+    "Ms Thao talks to Farmer Hai, who stands just out of frame on the left; she glances toward him, not at the camera."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level on the walkway in front of the pen: Ms Thao holds a manure shovel in her right hand",
+     "giay": 3.5,
+     "hanh_dong": "she points the shovel blade at the stale urine lying in the drainage channel and scrapes a little along it",
+     "thoai": {
+      "ai": "thao",
+      "cach": "clear and practical, like showing a neighbour",
+      "noi": "Bước một, dọn phân, khơi rãnh hằng ngày, đừng để nước tiểu đọng."
+     }
+    },
+    {
+     "khung": "a medium shot at eye level beside the pen wall, the camera tilting up slightly toward the low roof",
+     "hanh_dong": "she loosens the rope at the top of the blue tarpaulin and lowers its top edge just under the roof, opening one horizontal gap about a hand's width high while the tarpaulin below stays closed down to the ground; then she pats the lower tarpaulin",
+     "thoai": {
+      "ai": "thao",
+      "cach": "confident and reassuring",
+      "noi": "Bước hai, chỗ heo nằm vẫn che kín, hé một khe bạt sát nóc."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "sec": 8,
+   "canh": "chuong_ho",
+   "nguoi": [
+    "bac",
+    "bacgai",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "bacgai": "giua",
+    "thao": "phai"
+   },
+   "giu": [
+    "Ms Thao wears short white rubber boots under her trouser hems.",
+    "Everyone stands for the whole clip; nobody holds anything. Several pigs lie quietly in the pen."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level onto Farmer Hai's wife in the middle, Farmer Hai beside her on the left, Ms Thao at the right edge of the frame",
+     "giay": 2.5,
+     "hanh_dong": "she folds her arms, tilts her head and eyes Ms Thao with suspicion",
+     "thoai": {
+      "ai": "bacgai",
+      "cach": "suspicious, arguing",
+      "noi": "Hé thế thì gió lùa, heo lại rét à?"
+     }
+    },
+    {
+     "khung": "a medium shot at eye level onto Ms Thao on the right, facing the farmer's wife",
+     "hanh_dong": "she points up at the open gap under the roof, moves her open hand upward like rising air, then lowers her hand and points at the closed tarpaulin near the floor where the pigs lie",
+     "thoai": {
+      "ai": "thao",
+      "cach": "patient and clear",
+      "noi": "Hơi ấm, hơi hôi bốc lên, thoát qua khe ấy. Dưới chân kín thì gió không lùa chỗ heo nằm."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "sec": 8,
+   "canh": "chuong_ho",
+   "nguoi": [
+    "bac",
+    "bacgai",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "bacgai": "giua",
+    "thao": "phai"
+   },
+   "giu": [
+    "Ms Thao wears short white rubber boots under her trouser hems.",
+    "Nobody holds anything. Only Ms Thao and Farmer Hai crouch, briefly, then stand again; the wife stays standing."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level beside the pen: Ms Thao on the right crouches down so her face is level with the pigs' snouts, showing how to do it",
+     "giay": 4.5,
+     "hanh_dong": "she sniffs lightly, taps the side of her nose, then points up at the gap under the roof, looking at Farmer Hai",
+     "thoai": {
+      "ai": "thao",
+      "cach": "practical, showing how",
+      "noi": "Bước ba, sáng nào cũng khom ngang mũi heo mà ngửi. Cay mắt thì hé thêm khe trên."
+     }
+    },
+    {
+     "khung": "a medium two-shot at eye level onto Farmer Hai on the left and his wife in the middle",
+     "hanh_dong": "Farmer Hai crouches to the pigs' snout height, sniffs, screws up his face and blinks hard, then stands up and shoots a sideways look at his wife; she glares back at him with her lips closed and silent",
+     "thoai": {
+      "ai": "bac",
+      "cach": "startled, then half-teasing his wife",
+      "noi": "Ối, hắc thật! Thế mà bà còn đòi che thêm lớp nữa."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "sec": 8,
+   "canh": "chuong_ho",
+   "nguoi": [
+    "bac",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "A few days later in the very same pen, same clothes: the floor is dry, the drainage channel is clean, the underside of the roof and the tarpaulin are dry with no droplets, and the open gap under the roof is still there. Four pigs stand eating at the trough; one pig stands on its own near the corner and gives a short dry cough now and then.",
+    "Ms Thao wears short white rubber boots under her trouser hems.",
+    "Both people stand for the whole clip; nobody holds anything."
+   ],
+   "am_thanh": "Only natural farm sounds: pigs chewing and grunting contentedly at the trough, one pig giving a short dry cough now and then, footsteps on dry concrete. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+   "shots": [
+    {
+     "khung": "a medium two-shot at eye level beside the pen: Farmer Hai on the left, Ms Thao on the right",
+     "giay": 4,
+     "hanh_dong": "he smiles and points at the pigs eating at the trough, then his smile fades and he points at the one pig coughing near the corner, looking at Ms Thao",
+     "thoai": {
+      "ai": "bac",
+      "cach": "pleased, then a little worried",
+      "noi": "Mấy hôm nay heo ăn khá hẳn rồi. Còn mỗi con này ho."
+     }
+    },
+    {
+     "khung": "a medium close-up at eye level onto Ms Thao",
+     "hanh_dong": "her face turns serious; she looks at the coughing pig, then back at Farmer Hai and raises one finger as a firm reminder",
+     "thoai": {
+      "ai": "thao",
+      "cach": "serious, firm and caring",
+      "noi": "Con nào ho mãi, sốt, bỏ ăn thì tách riêng, gọi thú y ngay bác ạ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "sec": 8,
+   "canh": "chuong_ho",
+   "nguoi": [
+    "thao",
+    "bac",
+    "bacgai"
+   ],
+   "vi_tri": {
+    "thao": "giua",
+    "bac": "trai",
+    "bacgai": "phai"
+   },
+   "giu": [
+    "The same pen a few days later: dry floor, clean drainage channel, no droplets on the roof, the open gap under the roof clearly visible; the pigs stand eating at the trough.",
+    "Ms Thao is in the foreground; Farmer Hai and his wife stand far behind her beside the pen, small and softly out of focus, watching the pigs, lips closed and silent for the whole clip.",
+    "Ms Thao's hands are empty; she holds nothing; she stays standing in one spot."
+   ],
+   "am_thanh": "Only natural farm sounds: pigs chewing and grunting contentedly at the trough, soft wind on the tarpaulin. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+   "khung": "a medium close-up at chest height onto Ms Thao standing in front of the pen, looking straight into the camera and talking to the viewer; behind her the pen with the open gap in the tarpaulin under the roof is clearly visible",
+   "hanh_dong": "on the first point she raises one finger, on the second two fingers and glances back at the gap under the roof, on the third three fingers and mimes a quick bend and sniff; small nods on the key words",
+   "thoai": {
+    "ai": "thao",
+    "cach": "warm and clear, like advising a neighbour",
+    "noi": "Bà con nhớ nhé: ngày nào cũng dọn phân. Che kín chỗ heo nằm, chừa khe hở trên nóc. Sáng cúi xuống ngửi, cay mắt là mở thêm."
+   }
+  },
+  {
+   "id": "C10",
+   "sec": 8,
+   "canh": "chuong_ho",
+   "nguoi": [
+    "thao",
+    "bac",
+    "bacgai"
+   ],
+   "vi_tri": {
+    "thao": "giua",
+    "bac": "trai",
+    "bacgai": "phai"
+   },
+   "giu": [
+    "The same pen a few days later: dry floor, clean drainage channel, no droplets on the roof, the open gap under the roof clearly visible; the pigs stand eating at the trough.",
+    "Ms Thao is in the foreground; Farmer Hai and his wife stand far behind her beside the pen, small and softly out of focus, watching the pigs, lips closed and silent for the whole clip.",
+    "Ms Thao's hands are empty; she holds nothing; she stays standing in one spot."
+   ],
+   "am_thanh": "Only natural farm sounds: pigs chewing and grunting contentedly at the trough, soft wind on the tarpaulin. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+   "khung": "a medium close-up at chest height onto Ms Thao standing in front of the small family pen, looking straight into the camera and talking to the viewer; behind her the low corrugated roof, the old blue tarpaulin walls on bamboo posts and the open gap in the tarpaulin under the roof are clearly visible, exactly as in the place reference image",
+   "hanh_dong": "on the warning she looks serious and shakes her head slightly; then her face brightens, she tilts her head a little and opens her hand toward the camera as if asking the viewer; at the end she gives a warm smile and a small nod",
+   "thoai": {
+    "ai": "thao",
+    "cach": "serious on the warning, then friendly and inviting",
+    "noi": "Cứ bịt kín mít là heo dễ ho, dễ viêm phổi, chậm lớn. Nhà các bác che chuồng thế nào? Bình luận em nghe, nhớ lưu video lại."
+   }
+  }
+ ]
+}

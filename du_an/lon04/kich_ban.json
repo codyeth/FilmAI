@@ -1,0 +1,540 @@
+{
+ "ten": "Vụ án mất cám – Tập 3: Khách lạ vào trại (mẹo an toàn sinh học: thay ủng, sữa vôi, nhận biết heo ốm, ~100 s)",
+ "ma": "lon04",
+ "khung": {
+  "kieu_hinh": "live-action photorealistic farm comedy filmed on a real Vietnamese pig farm, with real Vietnamese people and real pigs, like a real phone video shot at the farm, not animation and not cartoon. Everything moves with real-world physics: things fall straight down under gravity, heavy things look heavy, and the pigs move and behave exactly like real pigs",
+  "anh_sang": "Natural bright morning sunlight coming from the left side of the frame, shadows falling to the right, soft and even on every face and every animal. Fresh, true-to-life colours.",
+  "am_thanh": "Only natural farm sounds: soft pig grunts, chewing and footsteps on concrete. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken."
+ },
+ "anh": {
+  "bac": "CAST BAC NONG DAN",
+  "thao": "THAO 34 TRAI",
+  "map": "CAST LON MAP",
+  "ti": "CAST LON TI",
+  "chuong": "SET CHUONG LON",
+  "tu": "CAST ONG TU"
+ },
+ "nhan_vat": {
+  "bac": {
+   "ten": "Farmer Hai",
+   "ta": "a Vietnamese man around fifty, a sun-tanned square face with thick eyebrows and a few wrinkles, short black hair greying at the temples",
+   "ao": "a brown button-up short-sleeved shirt, black trousers and tall black rubber boots",
+   "giong": "his loud, slightly rough middle-aged male voice"
+  },
+  "thao": {
+   "ten": "Ms Thao",
+   "ta": "a Vietnamese woman in her thirties with a friendly oval face, a bright smile and a light warm skin tone, and a straight chin-length bob haircut dyed an ashy lilac-grey colour",
+   "ao": "a pale lavender-blue short-sleeved button-up blouse with a pointed collar and a fitted peplum waist, slim black trousers tucked into tall white rubber boots",
+   "giong": "her clear, warm young woman's voice",
+   "anh_don": true
+  },
+  "map": {
+   "loai": "vat",
+   "ten": "Map the big pig",
+   "ta": "a real, very fat, round pink farm pig with a big snout, small sly eyes and upright ears, no clothes; always on four legs and behaving like a real pig, with no human facial expressions",
+   "giong": "a chubby, cheeky young male voice"
+  },
+  "ti": {
+   "loai": "vat",
+   "ten": "Ti the piglet",
+   "ta": "a real small, slim pale-pink piglet with small pink ears tilted forward and big innocent eyes, no clothes, much smaller than a grown pig; always on four legs and behaving like a real piglet",
+   "giong": "a small, high, boyish voice"
+  },
+  "tu": {
+   "ten": "Mr Tu the trader",
+   "ta": "a plump Vietnamese man around fifty-five with a round face, a thin moustache, slicked-back black hair and a cheerful, smug grin",
+   "ao": "a bright patterned short-sleeved shirt, a thin gold chain, khaki trousers and black rubber boots caked with brown mud",
+   "giong": "his booming, jovial, sly older male voice"
+  }
+ },
+ "boi_canh": {
+  "chuong": {
+   "ta": "A clean open-sided pig pen under a corrugated metal roof on a rural Vietnamese farm: a smooth grey concrete floor, a long stainless-steel feeding trough along the right side, a small pile of golden straw on the floor in the left corner. A low grey concrete wall separates the pen from a concrete walkway outside it. The only feed anywhere is light-brown powdered bran.",
+   "tuong": "a low grey concrete wall topped with galvanised metal bars, with green trees and the sky behind it"
+  }
+ },
+ "clip": [
+  {
+   "id": "C01",
+   "sec": 8,
+   "canh": "chuong",
+   "vat": [
+    "map",
+    "ti"
+   ],
+   "vi_tri": {
+    "map": "phai",
+    "ti": "trai"
+   },
+   "giu": [
+    "There are exactly two pigs, each appears only once: Map, a real very fat pig, and Ti, a real small slim piglet; both on four legs, no clothes.",
+    "No person is in the frame in this clip; the pigs stand inside the pen at the low wall, peeking over it toward the walkway.",
+    "When a pig talks only its snout and mouth move naturally, like a real pig grunting."
+   ],
+   "am_thanh": "The sound of a motorbike engine stopping nearby, then natural farm sounds: soft pig grunts and footsteps on concrete. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken.",
+   "shots": [
+    {
+     "khung": "a close-up at pig eye level onto Map peeking over the low wall, staring wide-eyed toward the walkway",
+     "giay": 4,
+     "hanh_dong": "Map's ears prick up and he leans sideways toward Ti",
+     "thoai": {
+      "ai": "map",
+      "cach": "alarmed whisper",
+      "noi": "Tí ơi, ủng ông kia dính bùn trại khác kìa!"
+     }
+    },
+    {
+     "khung": "a close-up at pig eye level onto Ti beside Map at the wall",
+     "hanh_dong": "Ti's eyes go wide and he takes a small step back",
+     "thoai": {
+      "ai": "ti",
+      "cach": "frightened, small and high",
+      "noi": "Thế là mang bệnh vào chuồng à anh?!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac",
+    "tu"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "tu": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip. This happens in the concrete walkway outside the pen.",
+    "Mr Tu's black rubber boots are caked with wet brown mud.",
+    "Both people stand for the whole clip; nobody sits down.",
+    "Nobody holds anything in this clip."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level in the walkway: the farmer on the left hurries up with open arms to welcome Mr Tu, who strides in from the right in his muddy boots",
+     "giay": 4,
+     "hanh_dong": "the farmer shakes Mr Tu's hand warmly and waves him toward the pen",
+     "thoai": {
+      "ai": "bac",
+      "cach": "warm and hospitable",
+      "noi": "Ông Tư đến xem heo à, vào đây vào đây!"
+     }
+    },
+    {
+     "khung": "a medium close-up at eye level onto Mr Tu",
+     "hanh_dong": "Mr Tu rubs his hands together greedily and grins",
+     "thoai": {
+      "ai": "tu",
+      "cach": "jovial, greedy",
+      "noi": "Nghe nói nhà ông có con Mập béo nhất xóm!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "sec": 8,
+   "canh": "chuong",
+   "vat": [
+    "map"
+   ],
+   "giu": [
+    "Only one pig is in the frame: Map, a real very fat pig on four legs, no clothes, appearing only once.",
+    "No person is in the frame in this clip.",
+    "When a pig talks only its snout and mouth move naturally, like a real pig grunting."
+   ],
+   "shots": [
+    {
+     "khung": "a close-up at pig eye level onto Map inside the pen",
+     "giay": 3,
+     "hanh_dong": "Map's jaw drops and he freezes in shock",
+     "thoai": {
+      "ai": "map",
+      "cach": "horrified",
+      "noi": "Cháu... bị bán á?!"
+     }
+    },
+    {
+     "khung": "a medium shot at pig eye level onto Map in the middle of the pen floor",
+     "hanh_dong": "Map folds his front legs, then his back legs, and flops onto his side in the middle of the floor like a real pig lying down, then lets out a few fake raspy coughs",
+     "thoai": {
+      "ai": "map",
+      "cach": "exaggerated weak voice, fake coughing",
+      "noi": "Khụ khụ... cháu ốm lắm, không ai mua đâu!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "tu",
+    "bac"
+   ],
+   "vat": [
+    "map"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "tu": "phai",
+    "map": "giua"
+   },
+   "giu": [
+    "Only one pig is in the frame: Map, a real very fat pig on four legs, no clothes, appearing only once.",
+    "Mr Tu's black rubber boots are caked with wet brown mud.",
+    "Nobody holds anything in this clip.",
+    "When a pig talks only its snout and mouth move naturally, like a real pig grunting."
+   ],
+   "shots": [
+    {
+     "khung": "a medium-wide shot at eye level: Mr Tu on the right lifts one muddy boot to step over the low wall into the pen; Map jumps up off the floor and trots to the wall, pushing his snout against the boot and snorting loudly; the farmer on the left watches",
+     "giay": 4.5,
+     "hanh_dong": "Mr Tu pulls his boot back in surprise and steps back onto the walkway"
+    },
+    {
+     "khung": "a medium close-up at eye level onto the farmer",
+     "hanh_dong": "the farmer throws up both hands, exasperated",
+     "thoai": {
+      "ai": "bac",
+      "cach": "exasperated, scolding",
+      "noi": "Thằng Mập hôm nay làm sao thế này!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "thao",
+    "tu"
+   ],
+   "vi_tri": {
+    "thao": "trai",
+    "tu": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip. This happens in the walkway outside the pen.",
+    "Mr Tu's black rubber boots are caked with wet brown mud.",
+    "Both people stand for the whole clip; nobody sits down.",
+    "Nobody holds anything in this clip."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level: Ms Thao walks in quickly with natural steps from the left side and stops in front of Mr Tu",
+     "giay": 3.5,
+     "hanh_dong": "Ms Thao raises one hand politely to stop him",
+     "thoai": {
+      "ai": "thao",
+      "cach": "polite but firm",
+      "noi": "Chú Tư ơi, khoan bước vào đã!"
+     }
+    },
+    {
+     "khung": "a medium close-up at eye level onto Mr Tu",
+     "hanh_dong": "Mr Tu shrugs and spreads his hands, smiling",
+     "thoai": {
+      "ai": "tu",
+      "cach": "easygoing, a little dismissive",
+      "noi": "Tôi xem heo thôi mà cô."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "sec": 10,
+   "canh": "chuong",
+   "nguoi": [
+    "thao",
+    "tu"
+   ],
+   "vi_tri": {
+    "thao": "trai",
+    "tu": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip. This happens in the walkway outside the pen.",
+    "Mr Tu's black rubber boots are caked with wet brown mud.",
+    "Both people stand for the whole clip; nobody sits down.",
+    "Nobody holds anything in this clip."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level onto Ms Thao on the left and Mr Tu on the right; Ms Thao points down at his muddy boots",
+     "giay": 4.5,
+     "hanh_dong": "Mr Tu looks down at his boots",
+     "thoai": {
+      "ai": "thao",
+      "cach": "clear and caring",
+      "noi": "Ủng chú vừa đi trại khác, mầm bệnh dính theo đấy ạ."
+     }
+    },
+    {
+     "khung": "a medium close-up at eye level onto Ms Thao",
+     "hanh_dong": "Ms Thao counts on her fingers",
+     "thoai": {
+      "ai": "thao",
+      "cach": "warm and confident, giving practical advice",
+      "noi": "Vào chuồng phải thay ủng riêng, rửa tay, sát trùng đã chú ạ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip. This happens at the entrance of the walkway outside the pen.",
+    "At the entrance of the walkway there is exactly one shallow black plastic tray on the ground. It holds only a thin layer of dry white lime powder.",
+    "Both people stand for the whole clip; nobody sits down.",
+    "Nobody holds anything in this clip."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level: the farmer on the left proudly points down at the tray of dry white lime powder on the ground; Ms Thao on the right looks at it",
+     "giay": 3.5,
+     "hanh_dong": "the farmer puffs out his chest, pleased with himself",
+     "thoai": {
+      "ai": "bac",
+      "cach": "proud",
+      "noi": "Chú rắc vôi ở cổng rồi đây!"
+     }
+    },
+    {
+     "khung": "a medium close-up at eye level onto Ms Thao",
+     "hanh_dong": "Ms Thao smiles kindly and shakes her head",
+     "thoai": {
+      "ai": "thao",
+      "cach": "gentle, correcting",
+      "noi": "Rắc vôi bột khô thì chưa diệt được mầm bệnh đâu chú."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "sec": 10,
+   "canh": "chuong",
+   "nguoi": [
+    "thao",
+    "bac"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip. This happens at the entrance of the walkway outside the pen.",
+    "At the entrance of the walkway there is exactly one shallow black plastic tray on the ground.",
+    "The farmer wears yellow rubber gloves and holds exactly one bucket and one wooden stick; Ms Thao holds nothing.",
+    "Both people stand for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level onto Ms Thao on the right explaining, the farmer on the left listening",
+     "giay": 5.5,
+     "hanh_dong": "Ms Thao mimes stirring with one hand, then points at the tray",
+     "thoai": {
+      "ai": "thao",
+      "cach": "warm and confident, giving practical advice",
+      "noi": "Pha vôi với nước thành sữa vôi sền sệt, đổ vào khay ở cổng, ai vào cũng nhúng ủng qua."
+     }
+    },
+    {
+     "khung": "a medium shot at eye level onto the farmer stirring thick white lime milk in the bucket with the wooden stick, then tipping the bucket so the thick white liquid pours down into the tray and spreads evenly inside it",
+     "hanh_dong": "Ms Thao nods approvingly; nobody speaks"
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "tu",
+    "thao"
+   ],
+   "vi_tri": {
+    "tu": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip. This happens at the entrance of the walkway outside the pen.",
+    "At the entrance of the walkway there is exactly one shallow black plastic tray on the ground. It is filled with thick white lime milk.",
+    "Mr Tu now wears a pair of clean bright yellow rubber boots that are clearly too small for him, instead of his muddy boots.",
+    "Both people stand for the whole clip; nobody sits down.",
+    "Nobody holds anything in this clip."
+   ],
+   "shots": [
+    {
+     "khung": "a medium-wide shot at eye level: Mr Tu on the left waddles awkwardly in the too-small yellow boots and steps through the tray, the thick white liquid splashing a little around his boots",
+     "giay": 4.5,
+     "hanh_dong": "Mr Tu grumbles with a comic grimace",
+     "thoai": {
+      "ai": "tu",
+      "cach": "grumbling, comically offended",
+      "noi": "Mua con heo mà như vào bệnh viện!"
+     }
+    },
+    {
+     "khung": "a medium close-up at eye level onto Ms Thao",
+     "hanh_dong": "Ms Thao laughs softly",
+     "thoai": {
+      "ai": "thao",
+      "cach": "cheerful",
+      "noi": "Thế mới giữ được cả đàn chú ạ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "thao",
+    "tu"
+   ],
+   "vat": [
+    "map",
+    "ti"
+   ],
+   "vi_tri": {
+    "tu": "trai",
+    "thao": "giua",
+    "map": "phai",
+    "ti": "trai"
+   },
+   "giu": [
+    "There are exactly two pigs, each appears only once: Map, a real very fat pig, and Ti, a real small slim piglet; both on four legs, no clothes.",
+    "Map lies on his side in the middle of the pen floor, eyes almost closed, pretending to be sick. Ti stands near the straw in the left corner.",
+    "Mr Tu wears clean bright yellow rubber boots that are too small for him.",
+    "Nobody holds anything in this clip.",
+    "When a pig talks only its snout and mouth move naturally, like a real pig grunting."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level inside the pen: Ms Thao in the centre crouches a little way from Map, Mr Tu standing on the left behind her",
+     "giay": 4,
+     "hanh_dong": "Ms Thao studies Map, trying not to smile",
+     "thoai": {
+      "ai": "thao",
+      "cach": "amused, knowing",
+      "noi": "Heo ốm thật thì nằm tách đàn một góc cơ."
+     }
+    },
+    {
+     "khung": "a close-up at pig eye level onto Map lying on the floor",
+     "hanh_dong": "Map's one eye opens a crack and peeks up, then snaps shut",
+     "thoai": {
+      "ai": "thao",
+      "ngoai_khung": true,
+      "cach": "laughing",
+      "noi": "Con này nằm ngay giữa lối, mắt còn hé nhìn kìa!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "tu"
+   ],
+   "vat": [
+    "map"
+   ],
+   "vi_tri": {
+    "tu": "trai",
+    "map": "phai"
+   },
+   "giu": [
+    "Only one pig is in the frame: Map, a real very fat pig on four legs, no clothes, appearing only once.",
+    "Mr Tu wears clean bright yellow rubber boots that are too small for him.",
+    "Nobody holds anything in this clip.",
+    "When a pig talks only its snout and mouth move naturally, like a real pig grunting."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level inside the pen onto Mr Tu on the left, laughing and slapping his thigh, Map lying on the floor on the right",
+     "giay": 4,
+     "hanh_dong": "Mr Tu points at Map, delighted",
+     "thoai": {
+      "ai": "tu",
+      "cach": "booming laugh, delighted",
+      "noi": "Diễn giỏi thế này, tôi trả giá gấp đôi!"
+     }
+    },
+    {
+     "khung": "a close-up at pig eye level onto Map",
+     "hanh_dong": "Map scrambles up onto his four legs in panic and shakes his head",
+     "thoai": {
+      "ai": "map",
+      "cach": "panicked, fast",
+      "noi": "Thôi cháu khỏi rồi! Cháu xấu lắm, không đáng tiền đâu!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac"
+   ],
+   "vat": [
+    "map",
+    "ti"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "map": "phai",
+    "ti": "giua"
+   },
+   "giu": [
+    "There are exactly two pigs, each appears only once: Map, a real very fat pig, and Ti, a real small slim piglet; both on four legs, no clothes.",
+    "Nobody holds anything in this clip.",
+    "When a pig talks only its snout and mouth move naturally, like a real pig grunting."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level onto the farmer on the left, resting one hand on the low wall beside Map, grinning toward someone off screen",
+     "giay": 4,
+     "hanh_dong": "the farmer pats Map's back proudly",
+     "thoai": {
+      "ai": "bac",
+      "cach": "proud, laughing",
+      "noi": "Không bán đâu ông ơi, nó là thám tử của trại tôi đấy!"
+     }
+    },
+    {
+     "khung": "a close-up at pig eye level onto Ti beside Map",
+     "hanh_dong": "Ti looks up at Map, teasing; Map snorts and turns his head away",
+     "thoai": {
+      "ai": "ti",
+      "cach": "cheeky, small and high",
+      "noi": "Anh Mập ơi, lần sau giả ốm nhớ nằm vào góc nhé!"
+     }
+    }
+   ]
+  }
+ ]
+}

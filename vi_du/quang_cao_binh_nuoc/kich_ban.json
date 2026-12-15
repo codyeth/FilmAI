@@ -1,0 +1,71 @@
+{
+ "ten": "Quảng cáo bình giữ nhiệt 22 s (3 clip)",
+ "ma": "qc01",
+ "khung": {
+  "kieu_hinh": "live-action photorealistic product commercial, clean and premium",
+  "am_thanh": "Soft natural ambience only. No background music. No subtitles, no captions, no on-screen text, no logos. Only the lines written above are spoken."
+ },
+ "anh": {
+  "binh": "SP BINH GIU NHIET",
+  "linh": "CAST LINH",
+  "vp": "SET VAN PHONG"
+ },
+ "nhan_vat": {
+  "binh": {
+   "loai": "vat",
+   "ten": "the thermos bottle",
+   "ta": "a slim matte sage-green stainless-steel thermos bottle with a brushed silver cap"
+  },
+  "linh": {
+   "ten": "Linh",
+   "ta": "a Vietnamese woman around twenty-six, a bright friendly face, shoulder-length straight black hair",
+   "ao": "a cream knit cardigan over a white T-shirt",
+   "giong": "her bright, friendly young-woman voice"
+  },
+  "dan": {
+   "loai": "giong",
+   "ten": "the narrator",
+   "giong": "a warm, confident young female voice-over"
+  }
+ },
+ "boi_canh": {
+  "vp": {
+   "ta": "A bright, airy modern office corner in the morning: a light oak desk by a large window, a small green plant in a white pot, soft daylight from the window on the left.",
+   "tuong": "a plain warm-white wall with nothing on it"
+  }
+ },
+ "clip": [
+  {
+   "id": "C01",
+   "sec": 6,
+   "canh": "vp",
+   "vat": ["binh"],
+   "giu": ["Exactly one thermos bottle stands upright on the desk for the whole clip."],
+   "khung": "a slow push-in close-up at desk height onto the thermos bottle, the window light rimming its edge",
+   "hanh_dong": "a thin wisp of steam rises from the open top of the bottle, its silver cap lying beside it, the plant leaves move gently in the background",
+   "am_thanh": "Soft morning office ambience, a faint ceramic clink. No background music. No subtitles, no captions, no on-screen text, no logos."
+  },
+  {
+   "id": "C02",
+   "sec": 8,
+   "canh": "vp",
+   "nguoi": ["linh"],
+   "vat": ["binh"],
+   "giu": ["Linh holds exactly one thermos bottle in her right hand for the whole clip; one white ceramic cup stands on the desk."],
+   "khung": "a medium shot at eye level onto Linh sitting at the desk, framed from the waist up, her face sharp",
+   "hanh_dong": "she pours steaming tea from the thermos bottle into the white cup, looks into the camera and smiles",
+   "thoai": {"ai": "linh", "cach": "cheerful and surprised", "noi": "Rót từ sáng mà tới chiều vẫn còn nóng hổi luôn."}
+  },
+  {
+   "id": "C03",
+   "sec": 8,
+   "canh": "vp",
+   "vat": ["binh"],
+   "giu": ["Exactly one thermos bottle stands upright on the desk for the whole clip, its silver cap closed."],
+   "khung": "a slow orbit at desk height around the thermos bottle, ending on a clean front view with soft window light",
+   "hanh_dong": "the bottle stays perfectly still as the light glides across its matte surface",
+   "thoai": {"ai": "dan", "cach": "warm and confident", "noi": "Giữ ấm cả ngày dài, gọn trong tay bạn."},
+   "am_thanh": "Soft room ambience under the voice-over. No background music. No subtitles, no captions, no on-screen text, no logos. Only the lines written above are spoken."
+  }
+ ]
+}

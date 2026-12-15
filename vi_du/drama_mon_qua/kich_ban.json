@@ -1,0 +1,107 @@
+{
+ "ten": "Món quà sinh nhật (drama thoại, 4 clip)",
+ "ma": "dr01",
+ "khung": {
+  "kieu_hinh": "live-action photorealistic family drama with real Vietnamese people"
+ },
+ "anh": {
+  "me": "CAST BA LOAN",
+  "ha": "CAST HA",
+  "minh": "CAST MINH",
+  "bep": "SET BEP"
+ },
+ "nhan_vat": {
+  "me": {
+   "ten": "Mrs Loan",
+   "ta": "a Vietnamese woman around sixty, a round face with sharp eyes and a firm mouth, short grey-streaked black hair",
+   "ao": "a plain maroon long-sleeved blouse and black trousers",
+   "giong": "her firm, slightly raspy older-woman voice"
+  },
+  "ha": {
+   "ten": "Hà",
+   "ta": "a Vietnamese woman around thirty, a gentle oval face, soft dark eyes, long black hair tied in a low ponytail",
+   "ao": "a pale-blue cotton shirt and beige trousers",
+   "giong": "her soft, clear young-woman voice"
+  },
+  "minh": {
+   "ten": "Minh",
+   "ta": "a Vietnamese man around thirty-two, a clean-cut face, short neat black hair, clean-shaven",
+   "ao": "a white short-sleeved polo shirt and dark-grey trousers",
+   "giong": "his calm, warm male voice"
+  }
+ },
+ "boi_canh": {
+  "bep": {
+   "ta": "A bright, clean kitchen of a Hanoi apartment in the daytime: white cabinets, a light wooden dining table with four chairs, a window with sheer white curtains.",
+   "tuong": "a plain cream wall with one round white clock and nothing else on it",
+   "khong_co": "calendar, poster or writing"
+  }
+ },
+ "clip": [
+  {
+   "id": "C01",
+   "sec": 6,
+   "canh": "bep",
+   "nguoi": ["me", "ha"],
+   "vi_tri": {"me": "trai", "ha": "phai"},
+   "giu": [
+    "A small red gift box tied with a gold ribbon sits on the dining table for the whole clip; there is exactly one box.",
+    "Mrs Loan and Hà both stand for the whole clip; nobody sits down."
+   ],
+   "khung": "a medium shot at eye level onto Mrs Loan on the left, framed from the waist up, her face sharp; Hà stands on the right, soft and out of focus",
+   "hanh_dong": "Mrs Loan points at the red gift box on the table and frowns at Hà",
+   "thoai": {"ai": "me", "cach": "suspicious and sharp", "noi": "Hộp gì đây? Lại mua linh tinh rồi phải không?"}
+  },
+  {
+   "id": "C02",
+   "sec": 6,
+   "canh": "bep",
+   "nguoi": ["me", "ha"],
+   "vi_tri": {"me": "trai", "ha": "phai"},
+   "giu": [
+    "A small red gift box tied with a gold ribbon sits on the dining table for the whole clip; there is exactly one box.",
+    "Mrs Loan and Hà both stand for the whole clip; nobody sits down."
+   ],
+   "khung": "a medium close-up at eye level onto Hà on the right, her whole face sharp; Mrs Loan on the left, soft and out of focus, her lips closed and silent the whole time",
+   "hanh_dong": "Hà smiles shyly and lowers her eyes",
+   "thoai": {"ai": "ha", "cach": "gentle, a little embarrassed", "noi": "Dạ, quà sinh nhật mẹ đấy ạ. Con định tối mới đưa."}
+  },
+  {
+   "id": "C03",
+   "sec": 6,
+   "canh": "bep",
+   "nguoi": ["me", "ha", "minh"],
+   "vi_tri": {"me": "trai", "minh": "giua", "ha": "phai"},
+   "giu": [
+    "A small red gift box tied with a gold ribbon sits on the dining table for the whole clip; there is exactly one box.",
+    "Everyone stands for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {
+     "khung": "a close-up of Mrs Loan's face",
+     "giay": 1.5,
+     "hanh_dong": "her frown slowly softens, her eyes glisten, her lips closed and silent"
+    },
+    {
+     "khung": "a medium shot at eye level of all three: Minh walks in from the doorway and stops in the centre, Hà on the right, Mrs Loan on the left",
+     "hanh_dong": "Minh smiles at his mother",
+     "thoai": {"ai": "minh", "cach": "warm, teasing", "noi": "Hà chọn cả tuần đấy mẹ ạ."}
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "sec": 8,
+   "canh": "bep",
+   "nguoi": ["me", "ha", "minh"],
+   "vi_tri": {"me": "trai", "minh": "giua", "ha": "phai"},
+   "giu": [
+    "Mrs Loan holds the small red gift box tied with a gold ribbon in both hands for the whole clip; there is exactly one box.",
+    "Everyone stands for the whole clip; nobody sits down."
+   ],
+   "khung": "a medium shot at eye level onto Mrs Loan on the left, the box in her hands, her face sharp; Minh and Hà soft behind her, lips closed",
+   "hanh_dong": "Mrs Loan looks down at the box and slowly up at Hà, trying not to smile",
+   "thoai": {"ai": "me", "cach": "gruff but moved, her voice softening at the end", "noi": "Ừ thì... lần sau đừng mua nữa. Tốn tiền lắm, nghe chưa con."}
+  }
+ ]
+}

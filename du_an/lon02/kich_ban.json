@@ -1,0 +1,202 @@
+{
+ "ten": "Bà hàng xóm sang đòi chia tiền bán lợn (drama hài làng quê, ~60 s)",
+ "ma": "lon02",
+ "khung": {
+  "kieu_hinh": "live-action photorealistic rural comedy drama with real Vietnamese villagers, like a real handheld phone video with a slight natural handheld shake, not animation and not cartoon",
+  "anh_sang": "Natural bright morning sunlight, soft and even on every face. Fresh, true-to-life colours.",
+  "am_thanh": "Only natural village sounds: soft pig grunts from the pen and a rooster crowing far away. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken."
+ },
+ "anh": {
+  "tu": "CAST ONG TU",
+  "vo": "CAST BA TU",
+  "hanh": "CAST BA HANH",
+  "san": "SET SAN NHA"
+ },
+ "nhan_vat": {
+  "tu": {
+   "ten": "Mr Tu",
+   "ta": "a Vietnamese farmer around fifty-five, a kind sun-tanned face with smile lines, short black hair with grey streaks",
+   "ao": "a faded light-blue long-sleeved shirt with rolled sleeves, black trousers and black rubber boots",
+   "giong": "his calm, warm, slightly husky middle-aged male voice"
+  },
+  "vo": {
+   "ten": "Mrs Tu",
+   "ta": "a Vietnamese woman around fifty, a round face with sharp eyebrows, black hair tied in a low bun",
+   "ao": "a red-and-white floral blouse and black trousers",
+   "giong": "her sharp, loud, quick-tempered middle-aged woman's voice"
+  },
+  "hanh": {
+   "ten": "Mrs Hanh",
+   "ta": "a Vietnamese woman around forty-eight, a long face with lively eyes and thin eyebrows, shoulder-length black hair under a conical palm-leaf hat",
+   "ao": "a plain purple long-sleeved blouse and black trousers, wearing a conical palm-leaf hat on her head",
+   "giong": "her loud, shrill, fast-talking woman's voice"
+  }
+ },
+ "boi_canh": {
+  "san": {
+   "ta": "The front yard of a rural Northern Vietnamese house in the morning: a brick-paved yard, the house doorway on the left, a bamboo gate on the right, a low brick pig pen at the back with several real pink pigs eating from a concrete trough, a few stacked feed sacks, an old wheelbarrow, a small wooden table near the pen, and green vegetable rows beyond.",
+   "tuong": "the low whitewashed brick wall of the pig pen with the pink pigs behind it"
+  }
+ },
+ "clip": [
+  {
+   "id": "C01", "sec": 6, "canh": "san",
+   "nguoi": ["tu", "hanh"],
+   "vi_tri": {"tu": "giua", "hanh": "phai"},
+   "giu": [
+    "Mr Tu holds exactly one long bamboo broom in both hands for the whole clip, never puts it down.",
+    "Everyone stands for the whole clip; nobody sits down. The pigs are real pigs in the pen; they never talk."
+   ],
+   "khung": "a medium shot at eye level: Mr Tu sweeping the yard in the centre, Mrs Hanh striding in from the gate on the right and stopping close to him",
+   "hanh_dong": "Mrs Hanh puts her hands on her hips and raises her voice; Mr Tu stops sweeping and stares at her, puzzled, lips closed",
+   "thoai": {"ai": "hanh", "cach": "loud, demanding, accusing", "noi": "Ông Tư! Bán lợn được cả đống tiền mà không định chia cho tôi à?"}
+  },
+  {
+   "id": "C02", "sec": 8, "canh": "san",
+   "nguoi": ["tu", "hanh"],
+   "vi_tri": {"tu": "giua", "hanh": "phai"},
+   "giu": [
+    "Mr Tu holds exactly one long bamboo broom in both hands for the whole clip.",
+    "Everyone stands for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {"khung": "a medium close-up at eye level onto Mr Tu, his face sharp; Mrs Hanh soft at the right edge, lips closed", "giay": 3.5,
+     "hanh_dong": "Mr Tu frowns in confusion, leaning on the broom",
+     "thoai": {"ai": "tu", "cach": "baffled", "noi": "Ơ hay! Lợn nhà tôi, sao lại chia tiền cho bà?"}},
+    {"khung": "a close-up at eye level onto Mrs Hanh's face under her conical hat",
+     "hanh_dong": "Mrs Hanh narrows her eyes and points at him",
+     "thoai": {"ai": "hanh", "cach": "suspicious, needling", "noi": "Ông định ăn một mình đấy à?"}}
+   ]
+  },
+  {
+   "id": "C03", "sec": 6, "canh": "san",
+   "nguoi": ["vo", "tu", "hanh"],
+   "vi_tri": {"vo": "trai", "tu": "giua", "hanh": "phai"},
+   "giu": [
+    "Mrs Tu carries exactly one bamboo basket of green vegetables on her arm for the whole clip; Mr Tu holds exactly one bamboo broom.",
+    "Everyone stands for the whole clip; nobody sits down."
+   ],
+   "khung": "a medium shot at eye level onto Mrs Tu stepping out of the house doorway on the left, her face sharp; Mr Tu in the centre and Mrs Hanh on the right, both lips closed",
+   "hanh_dong": "Mrs Tu stops, glares at her husband with suspicion",
+   "thoai": {"ai": "vo", "cach": "angry, suspicious", "noi": "Chia tiền gì? Ông làm ăn gì với bà ấy mà giấu tôi?"}
+  },
+  {
+   "id": "C04", "sec": 8, "canh": "san",
+   "nguoi": ["vo", "tu", "hanh"],
+   "vi_tri": {"vo": "trai", "tu": "giua", "hanh": "phai"},
+   "giu": [
+    "Mrs Tu carries exactly one bamboo basket of green vegetables on her arm; Mr Tu holds exactly one bamboo broom.",
+    "Everyone stands for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {"khung": "a close-up at eye level onto Mr Tu's face", "giay": 2.5,
+     "hanh_dong": "Mr Tu shakes his head and waves one hand",
+     "thoai": {"ai": "tu", "cach": "flustered, defending himself", "noi": "Có làm ăn cái gì đâu!"}},
+    {"khung": "a medium close-up at eye level onto Mrs Hanh on the right, her face sharp, the pig pen behind her",
+     "hanh_dong": "Mrs Hanh smirks and gestures proudly toward the pigs",
+     "thoai": {"ai": "hanh", "cach": "smug, boastful", "noi": "Không có rau khoai nhà tôi thì lợn nhà ông béo được thế chắc?"}}
+   ]
+  },
+  {
+   "id": "C05", "sec": 8, "canh": "san",
+   "nguoi": ["vo", "tu", "hanh"],
+   "vi_tri": {"vo": "trai", "tu": "giua", "hanh": "phai"},
+   "giu": [
+    "Mrs Tu carries exactly one bamboo basket of green vegetables on her arm; Mr Tu holds exactly one bamboo broom.",
+    "Everyone stands for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {"khung": "a close-up at eye level onto Mrs Tu's face", "giay": 2.5,
+     "hanh_dong": "Mrs Tu jabs a finger at her husband",
+     "thoai": {"ai": "vo", "cach": "furious, commanding", "noi": "Ông giải thích ngay cho tôi!"}},
+    {"khung": "a medium close-up at eye level onto Mrs Hanh on the right",
+     "hanh_dong": "Mrs Hanh holds up one open hand with five fingers spread, then points at the pig pen",
+     "thoai": {"ai": "hanh", "cach": "pretending to be generous", "noi": "Tôi cũng chẳng tham đâu. Chia đôi tiền bán lợn là được!"}}
+   ]
+  },
+  {
+   "id": "C06", "sec": 8, "canh": "san",
+   "nguoi": ["vo", "tu", "hanh"],
+   "vi_tri": {"vo": "trai", "tu": "giua", "hanh": "phai"},
+   "giu": [
+    "Mrs Tu carries exactly one bamboo basket of green vegetables on her arm; Mr Tu holds exactly one bamboo broom.",
+    "Everyone stands for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {"khung": "a close-up at eye level onto Mrs Tu's face", "giay": 2,
+     "hanh_dong": "Mrs Tu's eyes go wide in shock",
+     "thoai": {"ai": "vo", "cach": "shocked", "noi": "Cái gì? Chia đôi á?"}},
+    {"khung": "a medium shot at eye level onto Mr Tu in the centre leaning on his broom, Mrs Tu and Mrs Hanh soft at the edges, lips closed",
+     "hanh_dong": "Mr Tu nods calmly with a sly little smile; both women stare at him, stunned",
+     "thoai": {"ai": "tu", "cach": "calm and sly", "noi": "Được! Chia thì chia. Nhưng mình tính sổ luôn một thể nhé!"}}
+   ]
+  },
+  {
+   "id": "C07", "sec": 8, "canh": "san",
+   "nguoi": ["vo", "tu", "hanh"],
+   "vi_tri": {"vo": "trai", "tu": "giua", "hanh": "phai"},
+   "giu": [
+    "The broom now leans against the pen wall. Mr Tu holds exactly one worn notebook in his hands; its pages face him and are never shown to the camera.",
+    "Mrs Tu carries exactly one bamboo basket of green vegetables on her arm. Everyone stands for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {"khung": "a medium shot at eye level: Mr Tu picks up a worn notebook from the small wooden table by the pen and opens it toward himself", "giay": 2,
+     "hanh_dong": "Mrs Hanh on the right shifts uneasily; Mrs Tu on the left leans in, curious; nobody speaks"},
+    {"khung": "a medium close-up at eye level onto Mr Tu reading from the notebook, its cover toward the camera",
+     "hanh_dong": "Mr Tu reads slowly and deliberately",
+     "thoai": {"ai": "tu", "cach": "slow, matter-of-fact, like reading an account", "noi": "Tháng trước, lợn nhà bà phá ba luống khoai nhà tôi."}}
+   ]
+  },
+  {
+   "id": "C08", "sec": 10, "canh": "san",
+   "nguoi": ["tu", "hanh"],
+   "vi_tri": {"tu": "giua", "hanh": "phai"},
+   "giu": [
+    "Mr Tu holds exactly one worn notebook in his hands; its pages face him and are never shown to the camera.",
+    "Everyone stands for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {"khung": "a medium close-up at eye level onto Mr Tu reading from the notebook, its cover toward the camera", "giay": 3.5,
+     "hanh_dong": "Mr Tu turns a page calmly",
+     "thoai": {"ai": "tu", "cach": "calm, matter-of-fact", "noi": "Tuần trước, nó ăn sạch hai luống rau cải."}},
+    {"khung": "a close-up at eye level onto Mr Tu's face as he looks up from the notebook at Mrs Hanh",
+     "hanh_dong": "Mr Tu raises an eyebrow with a polite, dry smile",
+     "thoai": {"ai": "tu", "cach": "dry, polite, deadpan", "noi": "Hôm qua lại húc đổ cả hàng rào. Bà định trả tiền mặt hay chuyển khoản?"}}
+   ]
+  },
+  {
+   "id": "C09", "sec": 6, "canh": "san",
+   "nguoi": ["hanh"],
+   "giu": ["Mrs Hanh stands for the whole clip."],
+   "khung": "a close-up at eye level onto Mrs Hanh's face under her conical hat",
+   "hanh_dong": "Mrs Hanh's confidence drains away; she blinks, forces an awkward smile and looks away",
+   "thoai": {"ai": "hanh", "cach": "stammering, caught out", "noi": "Ơ... cái đấy lại là chuyện khác!"}
+  },
+  {
+   "id": "C10", "sec": 6, "canh": "san",
+   "nguoi": ["hanh"],
+   "giu": ["Mrs Hanh stays on her feet for the whole clip."],
+   "khung": "a medium shot at eye level onto Mrs Hanh near the bamboo gate on the right",
+   "hanh_dong": "Mrs Hanh waves her hand dismissively and backs away toward the gate, then turns to leave quickly",
+   "thoai": {"ai": "hanh", "cach": "fake-cheerful, in a hurry", "noi": "Thôi, hàng xóm với nhau tính toán làm gì! Tôi về nấu cơm đây!"}
+  },
+  {
+   "id": "C11", "sec": 10, "canh": "san",
+   "nguoi": ["vo", "tu"],
+   "vi_tri": {"vo": "trai", "tu": "phai"},
+   "giu": [
+    "Mr Tu holds exactly one worn notebook; its pages are never shown to the camera. Mrs Tu carries exactly one bamboo basket of green vegetables.",
+    "The pigs are real pigs; they only grunt and never talk."
+   ],
+   "shots": [
+    {"khung": "a medium close-up at eye level onto Mrs Tu on the left, laughing, looking toward the gate", "giay": 3,
+     "thoai": {"ai": "vo", "cach": "laughing, teasing loudly", "noi": "Ơ! Thế không lấy tiền nữa à?"}},
+    {"khung": "a close-up of one real pink pig in the pen lifting its head over the trough", "giay": 1.5,
+     "hanh_dong": "the pig gives a loud grunt; nobody speaks"},
+    {"khung": "a medium close-up at eye level onto Mr Tu by the pen, notebook in hand, glancing at the pig",
+     "hanh_dong": "Mr Tu shakes his head with a wry smile",
+     "thoai": {"ai": "tu", "cach": "dry, sarcastic punchline", "noi": "Đấy, đến con lợn nhà tôi ăn xong còn biết im mồm!"}}
+   ]
+  }
+ ]
+}

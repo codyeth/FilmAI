@@ -1,0 +1,306 @@
+{
+ "ten": "Vụ án mất cám – Tập 2: Thủ phạm thật (hài trang trại lợn có chị Thảo, ~55 s)",
+ "ma": "lon03",
+ "khung": {
+  "kieu_hinh": "live-action photorealistic farm comedy filmed on a real Vietnamese pig farm, with real Vietnamese people and real pigs, like a real phone video shot at the farm, not animation and not cartoon. Everything moves with real-world physics: things fall straight down under gravity, heavy things look heavy, and the pigs move and behave exactly like real pigs",
+  "anh_sang": "Natural bright morning sunlight coming from the left side of the frame, shadows falling to the right, soft and even on every face and every animal. Fresh, true-to-life colours.",
+  "am_thanh": "Only natural farm sounds: soft pig grunts, chewing and footsteps on concrete. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken."
+ },
+ "anh": {
+  "bac": "CAST BAC NONG DAN",
+  "thao": "THAO 34 TRAI",
+  "map": "CAST LON MAP",
+  "ti": "CAST LON TI",
+  "chuong": "SET CHUONG LON"
+ },
+ "nhan_vat": {
+  "bac": {
+   "ten": "Farmer Hai",
+   "ta": "a Vietnamese man around fifty, a sun-tanned square face with thick eyebrows and a few wrinkles, short black hair greying at the temples",
+   "ao": "a brown button-up short-sleeved shirt, black trousers and tall black rubber boots",
+   "giong": "his loud, slightly rough middle-aged male voice"
+  },
+  "thao": {
+   "ten": "Ms Thao",
+   "ta": "a Vietnamese woman in her thirties with a friendly oval face, a bright smile and a light warm skin tone, and a straight chin-length bob haircut dyed an ashy lilac-grey colour",
+   "ao": "a pale lavender-blue short-sleeved button-up blouse with a pointed collar and a fitted peplum waist, slim black trousers tucked into tall white rubber boots",
+   "giong": "her clear, warm young woman's voice",
+   "anh_don": true
+  },
+  "map": {
+   "loai": "vat",
+   "ten": "Map the big pig",
+   "ta": "a real, very fat, round pink farm pig with a big snout, small sly eyes and upright ears, no clothes; always on four legs and behaving like a real pig, with no human facial expressions",
+   "giong": "a chubby, cheeky young male voice"
+  },
+  "ti": {
+   "loai": "vat",
+   "ten": "Ti the piglet",
+   "ta": "a real small, slim pale-pink piglet with small pink ears tilted forward and big innocent eyes, no clothes, much smaller than a grown pig; always on four legs and behaving like a real piglet",
+   "giong": "a small, high, boyish voice"
+  }
+ },
+ "boi_canh": {
+  "chuong": {
+   "ta": "A clean open-sided pig pen under a corrugated metal roof on a rural Vietnamese farm: a smooth grey concrete floor, a long stainless-steel feeding trough along the right side, a small pile of golden straw on the floor in the left corner. Outside the pen, in the concrete walkway on the other side of the low wall, one plain white woven plastic feed sack with no printing on it stands against the foot of the wall, out of the pigs' reach. The only feed anywhere is light-brown powdered bran.",
+   "tuong": "a low grey concrete wall topped with galvanised metal bars, with green trees and the sky behind it"
+  }
+ },
+ "clip": [
+  {
+   "id": "C01",
+   "sec": 8,
+   "canh": "chuong",
+   "anh_sang": "Warm golden late-afternoon sunlight, low in the sky, coming from the left side of the frame, long soft shadows falling to the right. True-to-life colours.",
+   "nguoi": [
+    "bac"
+   ],
+   "vat": [
+    "map"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "map": "phai"
+   },
+   "giu": [
+    "Only one pig is here: Map, a real fat pig on four legs, no clothes, appearing only once. The trough is empty.",
+    "The farmer stands outside the pen, on the walkway side of the low wall. There is exactly one black smartphone and exactly one small black phone clamp; the clamp is screwed tightly onto one metal bar and holds the phone firmly upright, facing into the pen. The phone screen is never shown to the camera.",
+    "When Map talks only his snout and mouth move naturally, like a real pig grunting."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level from inside the pen: the farmer on the left, behind the low wall, clips the phone into the clamp on the bars and points it into the pen, while Map on the right beside the empty trough watches him",
+     "giay": 4.5,
+     "hanh_dong": "the farmer checks the phone is held firmly, then points two fingers at his own eyes and then at Map",
+     "thoai": {
+      "ai": "bac",
+      "cach": "determined, like a detective",
+      "noi": "Đêm nay tao đặt máy quay, xem đứa nào ăn vụng!"
+     }
+    },
+    {
+     "khung": "a close-up at pig eye level onto Map's face beside the empty trough",
+     "hanh_dong": "Map turns his head away, unbothered, then lowers himself down onto the floor, front legs first and then back legs, like a real pig lying down",
+     "thoai": {
+      "ai": "map",
+      "cach": "lazy and cheeky",
+      "noi": "Bác cứ quay đi, cháu ngủ sớm lắm."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "sec": 8,
+   "refs": [
+    "map",
+    "ti",
+    "chuong"
+   ],
+   "prompt": "9:16 vertical live-action photorealistic farm footage filmed at night by a phone camera clamped to the bars of a pig pen, like a real night-time recording on a real Vietnamese pig farm, not animation and not cartoon. Everything moves with real-world physics and the animals behave exactly like real animals. One short scene in a single place, told in two shots joined by clean hard cuts; the same place and the same dim light in every shot. It is the middle of the night: the only light is one weak warm-yellow bulb hanging under the roof, shadows fall away from the bulb, slightly grainy phone-video look, but the animals are still clearly visible. The animals' eyes do not glow.\n\nThe same clean open-sided pig pen as in the place reference image, now at night: a smooth grey concrete floor, a long stainless-steel feeding trough along the right side, a small pile of golden straw on the floor in the left corner. Outside the pen, in the concrete walkway on the other side of the low wall, one plain white woven plastic feed sack with no printing on it stands against the foot of the wall, out of the pigs' reach; it has one small ragged hole at its bottom corner. The background wall is exactly as in the place reference image: a low grey concrete wall topped with galvanised metal bars, with dark trees and a dark night sky behind it.\n\nThe first reference image shows Map the big pig: a real, very fat, round pink farm pig with a big snout, small sly eyes and upright ears, no clothes. Keep its exact shape, colours and details as in that image; in the video there is exactly one of it. The second reference image shows Ti the piglet: a real small, slim pale-pink piglet with small pink ears tilted forward and big innocent eyes, no clothes, much smaller than a grown pig. Keep its exact shape, colours and details as in that image; in the video there is exactly one of it. The third reference image shows the place itself, empty: keep its layout, walls and colours exactly as in that image.\n\nNo person is here. There are exactly two pigs, Map and Ti, each appears only once; they are real pigs lying on the floor, no clothes. Ti sleeps on the straw on the left, Map lies by the trough on the right. There is exactly one small brown rat, about the size of a hand.\n\nShot 1: a fixed high-angle wide shot from the phone on the bars, looking past the sleeping pigs toward the feed sack outside the wall; this shot lasts about 4 seconds. The small brown rat scurries along the foot of the wall in the walkway, squeezes into the hole at the bottom corner of the sack, and a thin trickle of light-brown powdered bran slides out onto the concrete under gravity. Both pigs keep sleeping, silent.\n\nShot 2: a close-up at pig eye level onto Map lying by the trough. Map lifts his head and pricks up his ears, staring toward the sack. Map the big pig speaks Vietnamese in a tense whisper, in a chubby, cheeky young male voice with a natural Northern Hanoi accent, every word clear, and says: Tí ơi... có trộm thật kìa! When Map talks only his snout and mouth move naturally, like a real pig grunting. Only Map speaks in this shot.\n\nOnly quiet night farm sounds: crickets, soft pig breathing and the tiny scratching of the rat. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark, no date or time stamp. Only the line written above is spoken. Every voice speaks Vietnamese with a natural Northern Hanoi accent."
+  },
+  {
+   "id": "C03",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip.",
+    "The farmer holds exactly one black smartphone in his right hand for the whole clip; its screen is never shown to the camera.",
+    "Both people stand for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {
+     "khung": "a medium close-up at eye level onto the farmer on the left, staring down at the phone in his hand",
+     "giay": 3,
+     "hanh_dong": "his jaw drops, he slaps his forehead with his left hand, then bursts out laughing at himself",
+     "thoai": {
+      "ai": "bac",
+      "cach": "stunned, then laughing at himself",
+      "noi": "Trời đất! Hoá ra là con chuột!"
+     }
+    },
+    {
+     "khung": "a medium shot at eye level: Ms Thao walks in with natural steps from the right side and stops beside the farmer, smiling; her white rubber boots are a little wet",
+     "hanh_dong": "Ms Thao raises one hand in greeting, then points toward the trough off screen",
+     "thoai": {
+      "ai": "thao",
+      "cach": "cheerful and friendly",
+      "noi": "Chú Hai ơi, không chỉ có chuột đâu chú!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "thao",
+    "bac"
+   ],
+   "vat": [
+    "map"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "giua",
+    "map": "phai"
+   },
+   "giu": [
+    "Only one pig is here: Map, a real fat pig on four legs, no clothes, appearing only once; his mouth stays closed except when eating.",
+    "The stainless-steel trough is heaped with light-brown powdered bran right up over its rim, and a lot of spilled bran lies on the floor beneath it.",
+    "Nobody holds anything except the handful of bran in shot 1."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level inside the pen: Map on the right pushes his snout into the over-full trough and bran tips over the rim and falls straight down onto the floor; Ms Thao in the centre crouches at the near end of the trough, about an arm's length from Map, and scoops up a handful of the spilled bran from the floor; the farmer stands on the left",
+     "giay": 5,
+     "hanh_dong": "Ms Thao holds out the handful of bran toward the farmer, a little bran sifting through her fingers",
+     "thoai": {
+      "ai": "thao",
+      "cach": "patient and clear, explaining",
+      "noi": "Chú đổ đầy tràn máng, heo ủi rơi hết ra đất thế này này."
+     }
+    },
+    {
+     "khung": "a medium close-up at eye level onto the farmer's face",
+     "hanh_dong": "the farmer scratches the back of his head, embarrassed",
+     "thoai": {
+      "ai": "bac",
+      "cach": "sheepish",
+      "noi": "Thế mà chú cứ đổ cho thằng Mập."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "sec": 10,
+   "canh": "chuong",
+   "nguoi": [
+    "thao",
+    "bac"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip.",
+    "Nobody holds anything in this clip.",
+    "Both people stand for the whole clip; nobody sits down."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level onto Ms Thao on the right beside the end of the trough, the farmer on the left listening and nodding",
+     "giay": 5,
+     "hanh_dong": "Ms Thao holds up one hand and counts on her fingers",
+     "thoai": {
+      "ai": "thao",
+      "cach": "warm and confident, giving practical advice",
+      "noi": "Chú đổ vừa đủ thôi, đừng để tràn máng, heo ăn gần hết mới đổ thêm."
+     }
+    },
+    {
+     "khung": "a close-up onto the bottom corner of the white feed sack in the walkway outside the pen, with a small ragged hole gnawed in it and a little bran trickled out; only Ms Thao's hand is in the frame, no face is visible",
+     "hanh_dong": "Ms Thao's finger taps the frayed edge of the hole",
+     "thoai": {
+      "ai": "thao",
+      "ngoai_khung": true,
+      "cach": "warm and confident, giving practical advice",
+      "noi": "Bao cám buộc kín, kê cao cho khỏi ẩm, bịt luôn lỗ chuột ạ."
+     }
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip. This happens in the walkway outside the pen.",
+    "There is exactly one plain white woven feed sack with no printing, exactly one short piece of string, and exactly one low wooden pallet standing on the floor a hand's width away from the wall.",
+    "Ms Thao holds nothing and keeps her lips closed the whole clip."
+   ],
+   "shots": [
+    {
+     "khung": "a medium-wide shot at eye level in the walkway: the farmer on the left twists the mouth of the white feed sack shut and ties it tightly with the string, then bends his knees, wraps both arms around the heavy sack and lifts it with visible effort onto the wooden pallet, where it settles and stays still; Ms Thao watches on the right",
+     "giay": 4.5,
+     "hanh_dong": "the sack sags and settles naturally on the pallet"
+    },
+    {
+     "khung": "a medium shot at eye level onto the farmer on the left turning to Ms Thao on the right",
+     "hanh_dong": "the farmer gives her a big thumbs-up and grins; Ms Thao smiles and nods",
+     "thoai": {
+      "ai": "bac",
+      "cach": "cheerful and convinced",
+      "noi": "Nghe cháu Thảo, từ nay nhà chú hết mất cám!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac"
+   ],
+   "vat": [
+    "map"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "map": "phai"
+   },
+   "giu": [
+    "Only one pig is here: Map, a real fat pig on four legs, no clothes, appearing only once.",
+    "The trough now holds only a modest, level layer of light-brown powdered bran, nothing spilled.",
+    "In shot 2 the farmer holds exactly one small plastic scoop of bran in his right hand.",
+    "When Map talks only his snout and mouth move naturally, like a real pig grunting."
+   ],
+   "shots": [
+    {
+     "khung": "a close-up at pig eye level onto Map beside the trough, lifting his snout up toward the farmer",
+     "giay": 2.5,
+     "hanh_dong": "Map stares up at the farmer and snorts",
+     "thoai": {
+      "ai": "map",
+      "cach": "smug, demanding",
+      "noi": "Thế giờ bác xin lỗi cháu đi!"
+     }
+    },
+    {
+     "khung": "a medium shot at eye level onto the farmer on the left, grinning, tipping the small scoop so a stream of bran pours down into the trough and stays inside it",
+     "giay": 4,
+     "hanh_dong": "the farmer chuckles",
+     "thoai": {
+      "ai": "bac",
+      "cach": "teasing, laughing",
+      "noi": "Xin lỗi... nhưng cám vẫn đổ vừa đủ thôi nhé!"
+     }
+    },
+    {
+     "khung": "a close-up at pig eye level onto Map",
+     "hanh_dong": "Map lets out a loud huffing grunt, folds his front legs and then his back legs and flops down onto his side on the concrete, like a real pig lying down"
+    }
+   ]
+  }
+ ]
+}

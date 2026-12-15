@@ -1,0 +1,166 @@
+{
+ "ten": "Vụ án mất cám (hài trang trại lợn, ~30 s)",
+ "ma": "lon01",
+ "khung": {
+  "kieu_hinh": "live-action photorealistic farm comedy filmed on a real Vietnamese pig farm, with a real Vietnamese farmer and real pigs, like a real phone video shot at the farm, not animation and not cartoon",
+  "anh_sang": "Natural bright morning sunlight, soft and even on every face and every animal. Fresh, true-to-life colours.",
+  "am_thanh": "Only natural farm sounds: soft pig grunts, chewing and footsteps on concrete. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken."
+ },
+ "anh": {
+  "bac": "CAST BAC NONG DAN",
+  "map": "CAST LON MAP",
+  "ti": "CAST LON TI",
+  "chuong": "SET CHUONG LON"
+ },
+ "nhan_vat": {
+  "bac": {
+   "ten": "Farmer Hai",
+   "ta": "a Vietnamese man around fifty, a sun-tanned square face with thick eyebrows and a few wrinkles, short black hair greying at the temples",
+   "ao": "a brown button-up short-sleeved shirt, black trousers and tall black rubber boots",
+   "giong": "his loud, slightly rough middle-aged male voice"
+  },
+  "map": {
+   "loai": "vat",
+   "ten": "Map the big pig",
+   "ta": "a real, very fat, round pink farm pig with a big snout, small sly eyes and upright ears, no clothes",
+   "giong": "a chubby, cheeky young male voice"
+  },
+  "ti": {
+   "loai": "vat",
+   "ten": "Ti the piglet",
+   "ta": "a real small, slim pale-pink piglet with small pink ears tilted forward and big innocent eyes, no clothes, much smaller than a grown pig",
+   "giong": "a small, high, boyish voice"
+  }
+ },
+ "boi_canh": {
+  "chuong": {
+   "ta": "A clean open-sided pig pen under a corrugated metal roof on a rural Vietnamese farm in the morning: a smooth grey concrete floor, a long stainless-steel feeding trough along the right side, a small pile of golden straw on the floor in the left corner.",
+   "tuong": "a low grey concrete wall topped with galvanised metal bars, with green trees and a bright morning sky behind it"
+  }
+ },
+ "clip": [
+  {
+   "id": "C01", "sec": 6, "canh": "chuong",
+   "nguoi": ["bac"], "vat": ["map", "ti"],
+   "vi_tri": {"bac": "giua", "map": "phai", "ti": "trai"},
+   "giu": [
+    "There are exactly two pigs, Map and Ti, each appears only once. They are real pigs standing on four legs, never on two legs, no clothes.",
+    "The farmer holds exactly one blue plastic bucket of brown bran in his right hand for the whole clip, never puts it down.",
+    "The stainless-steel trough is completely empty and licked clean."
+   ],
+   "shots": [
+    {"khung": "a quick push-in close-up onto the empty stainless-steel trough, then up to Map's round face beside it", "giay": 1.5,
+     "hanh_dong": "Map blinks with a blank, innocent look, his mouth closed"},
+    {"khung": "a medium shot at eye level onto the farmer in the centre, from the knees up, the bucket in his right hand; Map on the right beside the trough, Ti lying on the straw in the background on the left",
+     "hanh_dong": "the farmer looks down at the empty trough, puzzled, then glares at Map",
+     "thoai": {"ai": "bac", "cach": "baffled and annoyed", "noi": "Ơ hay! Tao vừa đổ cả xô cám, đứa nào ăn hết rồi?"}}
+   ]
+  },
+  {
+   "id": "C02", "sec": 4, "canh": "chuong",
+   "vat": ["map"],
+   "giu": [
+    "Only one animal is in the frame: Map, a real pig on four legs, no clothes; no person is visible.",
+    "When Map talks only his snout and mouth move naturally, like a real pig."
+   ],
+   "khung": "a close-up at pig eye level onto Map's face beside the empty trough",
+   "hanh_dong": "Map lifts his head, puts on an innocent face and looks up off camera at the farmer",
+   "thoai": {"ai": "map", "cach": "fake-innocent and cheeky", "noi": "Bác nhìn cháu làm gì? Cháu đang giảm cân!"}
+  },
+  {
+   "id": "C03", "sec": 6, "canh": "chuong",
+   "vat": ["map"],
+   "giu": [
+    "Only one animal is in the frame: Map, a real pig on four legs, no clothes; no person is visible.",
+    "When Map talks only his snout and mouth move naturally, like a real pig."
+   ],
+   "khung": "a close-up at pig eye level onto Map's face",
+   "hanh_dong": "Map jerks his snout quickly toward the left, pointing at someone off screen, and nods",
+   "thoai": {"ai": "map", "cach": "quick, blaming, telling tales", "noi": "Bác hỏi thằng Tí ấy! Nó ăn từ sáng đến giờ!"}
+  },
+  {
+   "id": "C04", "sec": 8, "canh": "chuong",
+   "nguoi": ["bac"], "vat": ["ti"],
+   "vi_tri": {"ti": "trai", "bac": "phai"},
+   "giu": [
+    "Only one pig is here: Ti, a real small piglet on four legs, no clothes, appearing only once.",
+    "The farmer holds exactly one blue plastic bucket of brown bran in his right hand for the whole clip.",
+    "When Ti talks only his snout and mouth move naturally, like a real piglet."
+   ],
+   "shots": [
+    {"khung": "a close-up at piglet eye level onto Ti on the pile of straw on the left", "giay": 4.5,
+     "hanh_dong": "Ti startles, jumps up from the straw onto his four legs, eyes wide",
+     "thoai": {"ai": "ti", "cach": "shocked and indignant", "noi": "Ơ kìa! Anh ăn ba bữa sáng rồi mà còn nói em?"}},
+    {"khung": "a medium close-up at eye level onto the farmer's face",
+     "hanh_dong": "the farmer's eyebrows shoot up in surprise",
+     "thoai": {"ai": "bac", "cach": "stunned", "noi": "Cái gì cơ?"}}
+   ]
+  },
+  {
+   "id": "C05", "sec": 6, "canh": "chuong",
+   "nguoi": ["bac"], "vat": ["ti", "map"],
+   "vi_tri": {"ti": "trai", "bac": "giua", "map": "phai"},
+   "giu": [
+    "There are exactly two pigs, Ti and Map, each appears only once. They are real pigs on four legs, no clothes.",
+    "The blue plastic bucket of bran stands on the floor on the right, near Map; there is exactly one bucket.",
+    "Ti and Map keep their mouths closed the whole clip."
+   ],
+   "khung": "a low-angle shot at piglet eye level: the farmer crouches down in the centre beside Ti, who tries to cover the straw pile with his body; Map stands behind on the right",
+   "hanh_dong": "the farmer brushes the straw aside with his hand and reveals a hidden heap of brown bran underneath; Ti lowers his head; Map quietly takes a step toward the bucket",
+   "thoai": {"ai": "bac", "cach": "catching him out, half-amused", "noi": "Thế chỗ cám này là cái gì?"}
+  },
+  {
+   "id": "C06", "sec": 8, "canh": "chuong",
+   "nguoi": ["bac"], "vat": ["ti"],
+   "vi_tri": {"ti": "trai", "bac": "phai"},
+   "giu": [
+    "Only one pig is here: Ti, a real small piglet on four legs, no clothes, appearing only once.",
+    "A small heap of brown bran lies uncovered in the straw next to Ti.",
+    "When Ti talks only his snout and mouth move naturally, like a real piglet."
+   ],
+   "shots": [
+    {"khung": "a close-up at piglet eye level onto Ti beside the uncovered heap of bran", "giay": 4.5,
+     "hanh_dong": "Ti lowers his head and avoids looking up, sheepish",
+     "thoai": {"ai": "ti", "cach": "hesitant at first, then proudly serious", "noi": "Dạ... cháu tiết kiệm để phòng lúc kinh tế khó khăn!"}},
+    {"khung": "a medium close-up at eye level onto the farmer crouching, his face",
+     "hanh_dong": "the farmer nods slowly with a sarcastic half-smile",
+     "thoai": {"ai": "bac", "cach": "dry and sarcastic", "noi": "Tài chính ghê nhỉ!"}}
+   ]
+  },
+  {
+   "id": "C07", "sec": 8, "canh": "chuong",
+   "nguoi": ["bac"], "vat": ["map"],
+   "vi_tri": {"bac": "trai", "map": "phai"},
+   "giu": [
+    "Only one pig is here: Map, a real fat pig on four legs, no clothes, appearing only once.",
+    "There is exactly one blue plastic bucket of bran, on the floor on the right, and Map's snout is covered in brown bran.",
+    "When Map talks only his snout and mouth move naturally, like a real pig."
+   ],
+   "shots": [
+    {"khung": "a medium shot at eye level: the farmer on the left turns round and sees Map on the right with his head deep in the blue bucket, chewing loudly", "giay": 3,
+     "hanh_dong": "the farmer points at Map",
+     "thoai": {"ai": "bac", "cach": "shouting, exasperated", "noi": "Ơ! Thằng kia! Mày lại ăn à?"}},
+    {"khung": "a close-up at pig eye level onto Map's face, his snout covered in bran",
+     "hanh_dong": "Map lifts his head out of the bucket and tries to look calm and serious",
+     "thoai": {"ai": "map", "cach": "calm, pretending to be professional", "noi": "Cháu kiểm tra chất lượng cám thôi mà!"}}
+   ]
+  },
+  {
+   "id": "C08", "sec": 8, "canh": "chuong",
+   "nguoi": ["bac"], "vat": ["ti", "map"],
+   "vi_tri": {"ti": "trai", "bac": "giua", "map": "phai"},
+   "giu": [
+    "There are exactly two pigs, Ti and Map, each appears only once. They are real pigs on four legs, never on two legs, no clothes.",
+    "When a pig talks only its snout and mouth move naturally, like a real pig."
+   ],
+   "shots": [
+    {"khung": "a medium shot at pig eye level onto Ti on the left and Map on the right, looking at each other", "giay": 2.5,
+     "hanh_dong": "Ti looks at Map in alarm",
+     "thoai": {"ai": "ti", "cach": "urgent, panicked", "noi": "Chạy anh ơi!"}},
+    {"khung": "a wide shot of the whole pen: the farmer stands in the centre, hands on hips, while the two pigs run round him in circles",
+     "hanh_dong": "the farmer shakes his head, helpless",
+     "thoai": {"ai": "bac", "cach": "exasperated but funny, to himself", "noi": "Nuôi lợn hay nuôi báo thế này!"}}
+   ]
+  }
+ ]
+}

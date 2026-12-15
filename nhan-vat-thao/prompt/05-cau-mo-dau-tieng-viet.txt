@@ -1,0 +1,1 @@
+Tạo 1 video dài đúng 8 giây (không tạo hình ảnh, không rút ngắn), lời thoại phải nói trọn câu, bắt đầu nói và cử động ngay từ giây đầu tiên, nói liên tục tới giây cuối, không có khoảng lặng hay đứng yên ở đầu và cuối video, dùng đúng nhân vật được gắn thẻ, tạo ngay không hỏi lại. Mô tả:

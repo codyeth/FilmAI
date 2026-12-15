@@ -1,0 +1,44 @@
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credentials*
+
+# Heavy media & reference libraries (~14.6 GB)
+source/
+ẢNH THUML/
+du_lieu_flow_cu/
+output/*.mp4
+du_an/**/clips/
+du_an/**/*.mp4
+du_an/**/*.png
+du_an/**/*.jpg
+du_an/**/_hau_ky/
+nhan-vat-thao/video-mau/*.mp4
+tai_kenh/*.jpg
+tai_kenh/*.png
+
+# Runtime storage & local databases
+storage/
+jobs/
+*.db
+*.db-wal
+*.db-shm
+
+# Python & tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log

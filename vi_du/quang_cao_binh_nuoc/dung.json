@@ -1,0 +1,9 @@
+{
+ "thu_muc_clip": "clips",
+ "ra": "final_qc01.mp4",
+ "clip": [
+  {"file": "QC01-C01.mp4", "in": 0.5, "out": 4.5},
+  {"file": "QC01-C02.mp4", "in": 0.3, "out": 7.6},
+  {"file": "QC01-C03.mp4", "in": 0.2}
+ ]
+}

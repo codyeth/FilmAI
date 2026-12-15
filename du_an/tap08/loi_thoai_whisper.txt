@@ -1,0 +1,8 @@
+TAP08-C01.mp4: [0.0-5.0] Ông ơi, lận con nửa tháng rồi mà chẳng đứa nào ăn cám | [5.0-8.0] Cứ để nó bú, cai sữa khác ăn
+TAP08-C02.mp4: [0.0-5.2] Chào chào 2 bác, chuối nhà 9 sang biếu, lận con dạo này thế nào ạ? | [5.2-8.0] Khỏe thì khỏe, mà chẳng chịu ăn cám cháu ạ.
+TAP08-C03.mp4: [0.0-4.8] Cám có dở ở đâu bác? Tại chưa ai tập cho chúng nó ăn, máng lại xát lận mẹ. | [4.8-7.8] Cứ bú mẹ đến lúc cai, việc gì phải tập?
+TAP08-C04.mp4: [0.0-3.7] Thế không được bác ạ, sữa lận mẹ 3 tuần là ít dần. | [3.7-8.0] Nhà cháu nấu cháu loãng, trộn chuối 9 nghìn, lấy lông gà quyệt vào mỏm.
+TAP08-C05.mp4: [0.0-3.2] Thế đồ cá bát cho nó ăn dần có được không? | [3.2-6.0] Để lâu nó chua, chúng nó che đấy bát | [6.0-8.0] Cho ít 1, ăn hết lại cho
+TAP08-C06.mp4: [0.0-4.6] Thế thì từ mai bà nấu cháo, ngày cho ăn vài bữa, thử xem sao? | [4.6-8.1] Ừ, thử vài hôm, chúng nó chịu ăn thì cay sữa đỡ lo
+TAP08-C07.mp4: [0.0-8.0] Ba con thử xem nha, lận con trừng 1 tuần là cho tập ăn, cháo nguội trộn chuối chín cho ít 1, máng để xa lận mẹ.
+TAP08-C08.mp4: [0.0-3.6] Không tập sớm thì cai sữa xong lợn dễ bị sụt cân đấy ạ. | [3.6-7.5] Bà con thử rồi thấy thế nào, cùng bình luận cho em thảo biết nhé. | [7.5-9.5] Thấy hay thì nhớ lưu video lại ạ.

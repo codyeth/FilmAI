@@ -1,0 +1,214 @@
+{
+  "thu_muc_clip": "clips",
+  "ra": "final.mp4",
+  "toc_do": 1.05,
+  "lufs": -16,
+  "kenh": "thu-thao",
+  "_ghi": "in/out đo bằng năng lượng tiếng (lọc 250-3500 Hz, ngưỡng -34 dB) + silencedetect -32 dB + faster-whisper medium/large-v3. Đoạn: in = đầu tiếng -0,12 (đoạn đầu) / -0,1; out = cuối tiếng +0,2 (đoạn giữa) / +0,3 (đoạn cuối); tách mọi lặng > 0,42 s (sau tốc độ 1.05 là > 0,4 s, luật 14); chỗ đổi shot nằm trong lặng thì cắt đúng khung đổi shot (scene detect: C01 3.417, C02 3.958, C03 4.5, C04 2.417, C05 3.917, C07 2.958, C08 3.5). C10 dùng bản gen lại (nền đúng); 'TAP06-C10 (loi nen).mp4' KHÔNG dùng. Luật 7: C01-C08 không chữ. Chữ chốt C09 hiện từng dòng theo 3 đoạn cắt (dòng 1 lúc nói 'chỉ bỏ một bữa', dòng 2 đầu đoạn 'hẹn giờ', dòng 3 đầu đoạn 'lùa heo'), den gối 0,25 s sang đoạn sau cho khỏi chớp. Nhãn lưu ở đoạn cuối C10 lúc nói 'nhớ lưu video'.",
+  "clip": [
+    {
+      "file": "TAP06-C01.mp4",
+      "in": 0.96,
+      "out": 3.41
+    },
+    {
+      "file": "TAP06-C01.mp4",
+      "in": 3.93,
+      "out": 4.71
+    },
+    {
+      "file": "TAP06-C01.mp4",
+      "in": 5.11,
+      "out": 7.94
+    },
+    {
+      "file": "TAP06-C02.mp4",
+      "in": 1.08,
+      "out": 3.95
+    },
+    {
+      "file": "TAP06-C02.mp4",
+      "in": 4.22,
+      "out": 5.03
+    },
+    {
+      "file": "TAP06-C02.mp4",
+      "in": 5.18,
+      "out": 7.42
+    },
+    {
+      "file": "TAP06-C03.mp4",
+      "in": 0.69,
+      "out": 4.5
+    },
+    {
+      "file": "TAP06-C03.mp4",
+      "in": 4.89,
+      "out": 5.37
+    },
+    {
+      "file": "TAP06-C03.mp4",
+      "in": 5.55,
+      "out": 7.42
+    },
+    {
+      "file": "TAP06-C04.mp4",
+      "in": 0.38,
+      "out": 2.18
+    },
+    {
+      "file": "TAP06-C04.mp4",
+      "in": 2.66,
+      "out": 8.04
+    },
+    {
+      "file": "TAP06-C05.mp4",
+      "in": 0.12,
+      "out": 3.91
+    },
+    {
+      "file": "TAP06-C05.mp4",
+      "in": 4.09,
+      "out": 5.94
+    },
+    {
+      "file": "TAP06-C05.mp4",
+      "in": 6.05,
+      "out": 6.53
+    },
+    {
+      "file": "TAP06-C05.mp4",
+      "in": 6.76,
+      "out": 8.04
+    },
+    {
+      "file": "TAP06-C06.mp4",
+      "in": 1.16,
+      "out": 10.02
+    },
+    {
+      "file": "TAP06-C07.mp4",
+      "in": 0.33,
+      "out": 1.09
+    },
+    {
+      "file": "TAP06-C07.mp4",
+      "in": 1.31,
+      "out": 2.83
+    },
+    {
+      "file": "TAP06-C07.mp4",
+      "in": 3.2,
+      "out": 8.04
+    },
+    {
+      "file": "TAP06-C08.mp4",
+      "in": 0.18,
+      "out": 1.07
+    },
+    {
+      "file": "TAP06-C08.mp4",
+      "in": 1.28,
+      "out": 3.46
+    },
+    {
+      "file": "TAP06-C08.mp4",
+      "in": 3.87,
+      "out": 8.04
+    },
+    {
+      "file": "TAP06-C09.mp4",
+      "in": 0.17,
+      "out": 4.56,
+      "chu": [
+        {
+          "kieu": "chot",
+          "dong": [
+            "BỎ 1 BỮA, VẪN CHO UỐNG"
+          ],
+          "co": 48,
+          "tu": 2.1,
+          "y": 1150,
+          "den": 4.43
+        }
+      ]
+    },
+    {
+      "file": "TAP06-C09.mp4",
+      "in": 4.69,
+      "out": 6.3,
+      "chu": [
+        {
+          "kieu": "chot",
+          "dong": [
+            "BỎ 1 BỮA, VẪN CHO UỐNG",
+            "HẸN GIỜ LÁI TỪ HÔM TRƯỚC"
+          ],
+          "co": 48,
+          "tu": 0,
+          "y": 1150,
+          "den": 1.78
+        }
+      ]
+    },
+    {
+      "file": "TAP06-C09.mp4",
+      "in": 6.5,
+      "out": 8.04,
+      "chu": [
+        {
+          "kieu": "chot",
+          "dong": [
+            "BỎ 1 BỮA, VẪN CHO UỐNG",
+            "HẸN GIỜ LÁI TỪ HÔM TRƯỚC",
+            "LÙA HEO THẬT NHẸ NHÀNG"
+          ],
+          "co": 48,
+          "tu": 0,
+          "y": 1150
+        }
+      ]
+    },
+    {
+      "file": "TAP06-C10.mp4",
+      "in": 0,
+      "out": 3.27
+    },
+    {
+      "file": "TAP06-C10.mp4",
+      "in": 7.7,
+      "out": 9.97,
+      "chu": [
+        {
+          "kieu": "luu",
+          "noi": "LƯU LẠI DỊP BÁN HEO TẾT",
+          "tu": 0.35,
+          "y": 1300
+        }
+      ]
+    }
+  ],
+  "endcard": {
+    "giay": 2,
+    "tieu_de": "TRƯỚC KHI BÁN HEO",
+    "y": [
+      [
+        "Chỉ bỏ 1 bữa",
+        "nước vẫn cho uống đủ"
+      ],
+      [
+        "Hẹn giờ lái từ hôm trước",
+        "nhịn dưới 10 tiếng đến lúc xe chạy"
+      ],
+      [
+        "Lùa nhẹ bằng tấm ván",
+        "không roi, không quát"
+      ],
+      [
+        "Không bơm nước",
+        "luật cấm"
+      ]
+    ],
+    "nut": "+ Theo dõi"
+  }
+}

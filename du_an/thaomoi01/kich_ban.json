@@ -1,0 +1,73 @@
+{
+ "ten": "Thử chị Thảo chuẩn mới – cảnh C03 Tập 4",
+ "ma": "thaomoi01",
+ "khung": {
+  "kieu_hinh": "live-action photorealistic farm comedy filmed on a real Vietnamese pig farm, with real Vietnamese people and real pigs, like a real phone video shot at the farm, not animation and not cartoon. Everything moves with real-world physics: things fall straight down under gravity, heavy things look heavy, and the pigs move and behave exactly like real pigs",
+  "anh_sang": "Natural bright morning sunlight coming from the left side of the frame, shadows falling to the right, soft and even on every face and every animal. Fresh, true-to-life colours.",
+  "am_thanh": "Only natural farm sounds: soft pig grunts, chewing and footsteps on concrete. No background music, no background voices. No subtitles, no captions, no on-screen text, no logo, no watermark. Only the lines written above are spoken."
+ },
+ "anh": {
+  "bac": "CAST BAC NONG DAN",
+  "thao": "TRANG PHUC CHUAN",
+  "chuong": "SET CHUONG LON"
+ },
+ "nhan_vat": {
+  "bac": {
+   "ten": "Farmer Hai",
+   "ta": "a Vietnamese man around fifty, a sun-tanned square face with thick eyebrows and a few wrinkles, short black hair greying at the temples",
+   "ao": "a brown button-up short-sleeved shirt, black trousers and tall black rubber boots",
+   "giong": "his loud, slightly rough middle-aged male voice"
+  },
+  "thao": {
+   "ten": "Ms Thao",
+   "chuan": "thao"
+  }
+ },
+ "boi_canh": {
+  "chuong": {
+   "ta": "A clean open-sided pig pen under a corrugated metal roof on a rural Vietnamese farm: a smooth grey concrete floor, a long stainless-steel feeding trough along the right side, a small pile of golden straw on the floor in the left corner. A low grey concrete wall with a small metal gate separates the pen from a concrete walkway outside it. Along the bottom edge of the pen floor runs a shallow drainage channel. The only feed anywhere is light-brown powdered bran.",
+   "tuong": "a low grey concrete wall topped with galvanised metal bars, with green trees and the sky behind it"
+  }
+ },
+ "clip": [
+  {
+   "id": "C01",
+   "sec": 8,
+   "canh": "chuong",
+   "nguoi": [
+    "bac",
+    "thao"
+   ],
+   "vi_tri": {
+    "bac": "trai",
+    "thao": "phai"
+   },
+   "giu": [
+    "No pig is in the frame in this clip. This happens in the walkway outside the pen.",
+    "Both people stand for the whole clip.",
+    "Nobody holds anything in this clip."
+   ],
+   "shots": [
+    {
+     "khung": "a medium shot at eye level in the walkway: the farmer on the left waves his arms in panic toward Ms Thao who has just arrived on the right",
+     "giay": 3.5,
+     "hanh_dong": "the farmer points at the open gate",
+     "thoai": {
+      "ai": "bac",
+      "cach": "panicked",
+      "noi": "Thảo ơi, thằng Mập phá cổng trốn mất rồi!"
+     }
+    },
+    {
+     "khung": "a medium close-up at eye level onto Ms Thao",
+     "hanh_dong": "Ms Thao raises a calm hand and glances toward the pen",
+     "thoai": {
+      "ai": "thao",
+      "cach": "calm and thoughtful",
+      "noi": "Chú đi tìm trước, cháu xem chuồng đã. Heo bỏ đi là có lý do."
+     }
+    }
+   ]
+  }
+ ]
+}
